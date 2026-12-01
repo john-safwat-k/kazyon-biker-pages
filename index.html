@@ -1,0 +1,2675 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1F2B42">
+  <meta
+    name="description"
+    content="سياسة الخصوصية لتطبيق كازيون بايكر (Kazyon Biker) لنظامَي Android و iOS — توضيح جمع البيانات، تتبع الموقع أثناء الوردية، الكاميرا، الإشعارات، وحقوق المستخدمين."
+  >
+  <title>سياسة الخصوصية | كازيون بايكر</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F2B42'/%3E%3Cpath d='M20 16v32M20 32l18-16M26 27l18 21' stroke='%23F25C19' stroke-width='7' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E"
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <noscript>
+    <style>
+      [data-lang-pane][hidden],
+      [data-lang-inline][hidden] {
+        display: block !important;
+      }
+      .lang-switcher,
+      .js-only {
+        display: none !important;
+      }
+    </style>
+  </noscript>
+  <style>
+    /* =========================================================================
+       KAZYON BIKER — PRIVACY POLICY STYLESHEET
+       Brand tokens sourced 1:1 from docs/04-theme-and-ui-components.md &
+       docs/design_system.html, adapted for light/dark modes, RTL/LTR logical
+       properties, WCAG AA contrast, Forced Colors Mode, and print output.
+       ========================================================================= */
+
+    :root {
+      color-scheme: light dark;
+
+      /* Raw brand & semantic tokens */
+      --brand-orange: #F25C19;
+      --brand-orange-hover: #DA4500;
+      --brand-blue: #1F2B42;
+      --brand-blue-deep: #141D2E;
+
+      /* Light mode palette */
+      --bg-page-light: #EFF3F5;
+      --bg-surface-light: #FFFFFF;
+      --bg-subtle-light: #F6F8FA;
+      --bg-info-light: #EEF8FC;
+      --bg-warn-light: #FFF5F0;
+      --bg-success-light: #EDFCF4;
+
+      --text-primary-light: #1C1C1C;
+      --text-secondary-light: #4A4F57;
+      --text-heading-light: #1F2B42;
+      /* Deepened Kazyon orange (--o9/#C13F00 -> #B83B00) for >= 5.7:1 contrast on white */
+      --text-accent-light: #B83B00;
+      --text-info-light: #0A5A85;
+      --text-success-light: #066B3D;
+
+      --border-subtle-light: #D8DFE6;
+      --border-strong-light: #768496;
+      --border-warn-light: #F25C19;
+      --border-info-light: #268CBF;
+
+      --focus-ring-light: #B83B00;
+      --table-stripe-light: #F8FAFC;
+      --table-head-bg-light: #1F2B42;
+      --table-head-text-light: #FFFFFF;
+      --shadow-card-light: 0 2px 10px rgba(31, 43, 66, 0.06), 0 1px 2px rgba(31, 43, 66, 0.04);
+      --scrollbar-track-light: #E4E9EE;
+      --scrollbar-thumb-light: #6B7888;
+
+      /* Dark mode palette */
+      --bg-page-dark: #0E1522;
+      --bg-surface-dark: #162033;
+      --bg-subtle-dark: #1D2940;
+      --bg-info-dark: #132A3C;
+      --bg-warn-dark: #2E1D16;
+      --bg-success-dark: #102B21;
+
+      --text-primary-dark: #F1F5F9;
+      --text-secondary-dark: #B9C6D8;
+      --text-heading-dark: #FFFFFF;
+      /* Softened orange tint for >= 6.8:1 contrast on #162033 */
+      --text-accent-dark: #FF915C;
+      --text-info-dark: #7AD1F5;
+      --text-success-dark: #5EE3A4;
+
+      --border-subtle-dark: #2B3B57;
+      --border-strong-dark: #6D82A3;
+      --border-warn-dark: #FF8247;
+      --border-info-dark: #47A6D1;
+
+      --focus-ring-dark: #FF915C;
+      --table-stripe-dark: #1A263C;
+      --table-head-bg-dark: #24334F;
+      --table-head-text-dark: #FFFFFF;
+      --shadow-card-dark: 0 4px 16px rgba(0, 0, 0, 0.35);
+      --scrollbar-track-dark: #141D2E;
+      --scrollbar-thumb-dark: #6D82A3;
+
+      /* Resolved semantic tokens (light default + prefers-color-scheme fallback) */
+      --bg-page: var(--bg-page-light);
+      --bg-surface: var(--bg-surface-light);
+      --bg-subtle: var(--bg-subtle-light);
+      --bg-info: var(--bg-info-light);
+      --bg-warn: var(--bg-warn-light);
+      --bg-success: var(--bg-success-light);
+
+      --text-primary: var(--text-primary-light);
+      --text-secondary: var(--text-secondary-light);
+      --text-heading: var(--text-heading-light);
+      --text-accent: var(--text-accent-light);
+      --text-info: var(--text-info-light);
+      --text-success: var(--text-success-light);
+
+      --border-subtle: var(--border-subtle-light);
+      --border-strong: var(--border-strong-light);
+      --border-warn: var(--border-warn-light);
+      --border-info: var(--border-info-light);
+
+      --focus-ring: var(--focus-ring-light);
+      --table-stripe: var(--table-stripe-light);
+      --table-head-bg: var(--table-head-bg-light);
+      --table-head-text: var(--table-head-text-light);
+      --shadow-card: var(--shadow-card-light);
+      --scrollbar-track: var(--scrollbar-track-light);
+      --scrollbar-thumb: var(--scrollbar-thumb-light);
+
+      /* Spacing & Radii matching AppDimens */
+      --radius-sm: 0.5rem;
+      --radius-md: 0.75rem;
+      --radius-lg: 1rem;
+      --radius-xl: 1.5rem;
+      --radius-pill: 999px;
+
+      /* Layout measures */
+      --container-max: 75rem;
+      --reading-measure: 68ch;
+      --header-offset: 5rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: var(--bg-page-dark);
+        --bg-surface: var(--bg-surface-dark);
+        --bg-subtle: var(--bg-subtle-dark);
+        --bg-info: var(--bg-info-dark);
+        --bg-warn: var(--bg-warn-dark);
+        --bg-success: var(--bg-success-dark);
+
+        --text-primary: var(--text-primary-dark);
+        --text-secondary: var(--text-secondary-dark);
+        --text-heading: var(--text-heading-dark);
+        --text-accent: var(--text-accent-dark);
+        --text-info: var(--text-info-dark);
+        --text-success: var(--text-success-dark);
+
+        --border-subtle: var(--border-subtle-dark);
+        --border-strong: var(--border-strong-dark);
+        --border-warn: var(--border-warn-dark);
+        --border-info: var(--border-info-dark);
+
+        --focus-ring: var(--focus-ring-dark);
+        --table-stripe: var(--table-stripe-dark);
+        --table-head-bg: var(--table-head-bg-dark);
+        --table-head-text: var(--table-head-text-dark);
+        --shadow-card: var(--shadow-card-dark);
+        --scrollbar-track: var(--scrollbar-track-dark);
+        --scrollbar-thumb: var(--scrollbar-thumb-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg-page: light-dark(var(--bg-page-light), var(--bg-page-dark));
+        --bg-surface: light-dark(var(--bg-surface-light), var(--bg-surface-dark));
+        --bg-subtle: light-dark(var(--bg-subtle-light), var(--bg-subtle-dark));
+        --bg-info: light-dark(var(--bg-info-light), var(--bg-info-dark));
+        --bg-warn: light-dark(var(--bg-warn-light), var(--bg-warn-dark));
+        --bg-success: light-dark(var(--bg-success-light), var(--bg-success-dark));
+
+        --text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+        --text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+        --text-heading: light-dark(var(--text-heading-light), var(--text-heading-dark));
+        --text-accent: light-dark(var(--text-accent-light), var(--text-accent-dark));
+        --text-info: light-dark(var(--text-info-light), var(--text-info-dark));
+        --text-success: light-dark(var(--text-success-light), var(--text-success-dark));
+
+        --border-subtle: light-dark(var(--border-subtle-light), var(--border-subtle-dark));
+        --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+        --border-warn: light-dark(var(--border-warn-light), var(--border-warn-dark));
+        --border-info: light-dark(var(--border-info-light), var(--border-info-dark));
+
+        --focus-ring: light-dark(var(--focus-ring-light), var(--focus-ring-dark));
+        --table-stripe: light-dark(var(--table-stripe-light), var(--table-stripe-dark));
+        --table-head-bg: light-dark(var(--table-head-bg-light), var(--table-head-bg-dark));
+        --table-head-text: light-dark(var(--table-head-text-light), var(--table-head-text-dark));
+        --scrollbar-track: light-dark(var(--scrollbar-track-light), var(--scrollbar-track-dark));
+        --scrollbar-thumb: light-dark(var(--scrollbar-thumb-light), var(--scrollbar-thumb-dark));
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      accent-color: var(--text-accent);
+      scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+      scroll-padding-block-start: var(--header-offset);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html {
+        scroll-behavior: smooth;
+      }
+    }
+
+    @supports not (scrollbar-color: auto) {
+      .table-wrapper {
+        scrollbar-width: auto;
+      }
+      .table-wrapper::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+      }
+      .table-wrapper::-webkit-scrollbar-thumb {
+        background: var(--scrollbar-thumb);
+        border-radius: 999px;
+      }
+      .table-wrapper::-webkit-scrollbar-track {
+        background: var(--scrollbar-track);
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Almarai', system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--text-primary);
+      background-color: var(--bg-page);
+      text-align: start;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :root[lang="en"] body {
+      line-height: 1.62;
+    }
+
+    /* Visually hidden utility (WCAG skip link + live announcer) */
+    .visually-hidden:where(:not(:focus-within, :active)) {
+      position: absolute !important;
+      clip-path: inset(50%) !important;
+      overflow: hidden !important;
+      width: 1px !important;
+      height: 1px !important;
+      margin: -1px !important;
+      padding: 0 !important;
+      border: 0 !important;
+      white-space: nowrap !important;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      inset-block-start: 0.75rem;
+      inset-inline-start: 0.75rem;
+      z-index: 1000;
+      padding: 0.75rem 1.25rem;
+      background-color: var(--brand-blue);
+      color: #FFFFFF;
+      border: 2px solid var(--brand-orange);
+      border-radius: var(--radius-md);
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: var(--shadow-card);
+    }
+
+    /* High-contrast focus indicators */
+    :where(a:any-link, button, summary, [tabindex="0"], [tabindex="-1"]):focus-visible {
+      outline: 3px solid var(--focus-ring);
+      outline-offset: 3px;
+    }
+
+    /* =========================================================================
+       TOP BAR
+       ========================================================================= */
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 50;
+      background-color: var(--brand-blue);
+      border-block-end: 1px solid rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+    }
+
+    .header-inner {
+      max-inline-size: var(--container-max);
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 3vw, 2rem);
+      padding-block: 0.65rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      min-inline-size: 0;
+    }
+
+    .brand-logo {
+      inline-size: 6.25rem;
+      block-size: auto;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .brand-divider {
+      inline-size: 1px;
+      block-size: 1.5rem;
+      background-color: rgba(255, 255, 255, 0.28);
+      flex-shrink: 0;
+    }
+
+    .brand-app-name {
+      font-size: 0.9375rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.25;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+      flex-wrap: wrap;
+    }
+
+    /* Language Toggle (mirrors BikerLanguageToggle onDark) */
+    .lang-switcher {
+      display: inline-flex;
+      direction: ltr;
+      background-color: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: var(--radius-pill);
+      padding: 0.2rem;
+      gap: 0.2rem;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 700;
+      padding: 0.45rem 0.9rem;
+      min-block-size: 2.5rem;
+      min-inline-size: 4.5rem;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      line-height: 1.2;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background-color: #FFFFFF;
+      color: var(--brand-blue);
+    }
+
+    .lang-btn:not([aria-pressed="true"]):hover {
+      background-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .print-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 700;
+      padding: 0.45rem 0.9rem;
+      min-block-size: 2.75rem;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      line-height: 1.2;
+    }
+
+    .print-btn:hover {
+      background-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .print-btn svg,
+    .icon {
+      inline-size: 1.125rem;
+      block-size: 1.125rem;
+      flex-shrink: 0;
+    }
+
+    /* =========================================================================
+       CURVED HERO HEADER (mirrors BikerHeroHeader)
+       ========================================================================= */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-blue-deep) 100%);
+      color: #FFFFFF;
+      border-end-start-radius: var(--radius-xl);
+      border-end-end-radius: var(--radius-xl);
+      padding-block: clamp(2rem, 4vw, 3.25rem);
+      padding-inline: clamp(1rem, 3vw, 2rem);
+      margin-block-end: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero::before {
+      inset-block-start: -5rem;
+      inset-inline-end: -4rem;
+      inline-size: 18rem;
+      block-size: 18rem;
+      background: radial-gradient(circle, rgba(242, 92, 25, 0.35), transparent 70%);
+    }
+
+    .hero::after {
+      inset-block-end: -6rem;
+      inset-inline-start: -4rem;
+      inline-size: 16rem;
+      block-size: 16rem;
+      background: radial-gradient(circle, rgba(38, 140, 191, 0.28), transparent 70%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      max-inline-size: var(--container-max);
+      margin-inline: auto;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.875rem;
+      font-weight: 700;
+      color: #FFAC85;
+      margin-block-end: 0.65rem;
+    }
+
+    .hero h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.75rem, 1.25rem + 1.8vw, 2.65rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: #FFFFFF;
+      text-wrap: balance;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 1.25rem;
+      max-inline-size: 62ch;
+      font-size: clamp(0.95rem, 0.9rem + 0.3vw, 1.075rem);
+      color: #E2EAF4;
+      text-wrap: pretty;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-pill);
+      background-color: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 0.85rem;
+      color: #FFFFFF;
+      line-height: 1.4;
+    }
+
+    .meta-pill strong {
+      font-weight: 700;
+    }
+
+    /* =========================================================================
+       MAIN SHELL & LAYOUT (Sticky TOC + Content)
+       ========================================================================= */
+    .page-container {
+      max-inline-size: var(--container-max);
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 3vw, 2rem);
+      padding-block-end: 4rem;
+    }
+
+    /* Highlights Grid */
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(15.5rem, 100%), 1fr));
+      gap: 1rem;
+      margin-block-end: 1.75rem;
+    }
+
+    .highlight-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .highlight-head {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .icon-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      inline-size: 2.5rem;
+      block-size: 2.5rem;
+      border-radius: var(--radius-md);
+      flex-shrink: 0;
+      border: 1px solid transparent;
+    }
+
+    .icon-badge--orange {
+      background-color: var(--bg-warn);
+      color: var(--text-accent);
+      border-color: var(--border-warn);
+    }
+
+    .icon-badge--info {
+      background-color: var(--bg-info);
+      color: var(--text-info);
+      border-color: var(--border-info);
+    }
+
+    .icon-badge--success {
+      background-color: var(--bg-success);
+      color: var(--text-success);
+      border-color: var(--text-success);
+    }
+
+    .highlight-title {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-heading);
+      line-height: 1.35;
+    }
+
+    .highlight-card p {
+      margin: 0;
+      font-size: 0.925rem;
+      color: var(--text-secondary);
+      text-wrap: pretty;
+    }
+
+    /* Two-column reading layout on wide screens */
+    .content-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    @media (min-width: 62rem) {
+      .content-grid {
+        grid-template-columns: 17rem minmax(0, 1fr);
+        gap: 2rem;
+      }
+    }
+
+    /* Table of Contents */
+    .toc-panel {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.15rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 62rem) {
+      .toc-panel {
+        position: sticky;
+        inset-block-start: var(--header-offset);
+        max-block-size: calc(100dvh - var(--header-offset) - 1.5rem);
+        overflow-y: auto;
+      }
+    }
+
+    .toc-title {
+      margin: 0 0 0.75rem;
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--text-heading);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .toc-list a {
+      display: block;
+      padding: 0.5rem 0.75rem;
+      min-block-size: 2.5rem;
+      border-radius: var(--radius-sm);
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 700;
+      line-height: 1.4;
+      border-inline-start: 3px solid transparent;
+    }
+
+    .toc-list a:hover {
+      background-color: var(--bg-subtle);
+      color: var(--text-heading);
+    }
+
+    .toc-list a[aria-current="location"] {
+      background-color: var(--bg-warn);
+      color: var(--text-accent);
+      border-inline-start-color: var(--border-warn);
+    }
+
+    /* Policy Article & Sections */
+    .policy-article {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      min-inline-size: 0;
+    }
+
+    .policy-section {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.25rem, 3vw, 2rem);
+      box-shadow: var(--shadow-card);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      margin-block-end: 0.9rem;
+      padding-block-end: 0.75rem;
+      border-block-end: 1px solid var(--border-subtle);
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-inline-size: 2rem;
+      min-block-size: 2rem;
+      padding-inline: 0.4rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-warn);
+      color: var(--text-accent);
+      font-size: 0.875rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .policy-section h2 {
+      margin: 0;
+      font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.45rem);
+      font-weight: 800;
+      color: var(--text-heading);
+      line-height: 1.3;
+      text-wrap: balance;
+    }
+
+    .policy-section h3 {
+      margin: 1.35rem 0 0.5rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-heading);
+      line-height: 1.35;
+      text-wrap: balance;
+    }
+
+    .policy-section p {
+      margin: 0 0 0.85rem;
+      max-inline-size: var(--reading-measure);
+      color: var(--text-primary);
+      text-wrap: pretty;
+    }
+
+    .policy-section p:last-child {
+      margin-block-end: 0;
+    }
+
+    .policy-section ul,
+    .policy-section ol {
+      margin: 0 0 1rem;
+      padding-inline-start: 1.4rem;
+      max-inline-size: var(--reading-measure);
+    }
+
+    .policy-section li {
+      margin-block-end: 0.45rem;
+    }
+
+    .policy-section li:last-child {
+      margin-block-end: 0;
+    }
+
+    .policy-section a:not(.btn) {
+      color: var(--text-accent);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
+
+    .policy-section a:not(.btn):hover {
+      text-decoration-thickness: 2px;
+    }
+
+    code {
+      font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 0.1rem 0.35rem;
+      border-radius: 0.3rem;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-subtle);
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    /* Callout Banners (Prominent Disclosures) */
+    .callout {
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+      margin-block: 1rem;
+      border: 1px solid var(--border-subtle);
+      border-inline-start-width: 4px;
+      display: flex;
+      gap: 0.8rem;
+      align-items: flex-start;
+    }
+
+    .callout--warn {
+      background-color: var(--bg-warn);
+      border-color: var(--border-warn);
+    }
+
+    .callout--info {
+      background-color: var(--bg-info);
+      border-color: var(--border-info);
+    }
+
+    .callout--success {
+      background-color: var(--bg-success);
+      border-color: var(--text-success);
+    }
+
+    .callout-icon {
+      margin-block-start: 0.15rem;
+      flex-shrink: 0;
+    }
+
+    .callout--warn .callout-icon { color: var(--text-accent); }
+    .callout--info .callout-icon { color: var(--text-info); }
+    .callout--success .callout-icon { color: var(--text-success); }
+
+    .callout-body {
+      min-inline-size: 0;
+      flex: 1;
+    }
+
+    .callout-title {
+      margin: 0 0 0.3rem;
+      font-size: 0.975rem;
+      font-weight: 800;
+      color: var(--text-heading);
+    }
+
+    .callout-body p {
+      margin: 0;
+      font-size: 0.94rem;
+    }
+
+    /* =========================================================================
+       RESPONSIVE DATA & PERMISSIONS TABLE (Container Queries + Sticky Headers)
+       ========================================================================= */
+    .table-container {
+      container-type: inline-size;
+      margin-block: 1rem;
+    }
+
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      max-block-size: min(38rem, 75dvh);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      background-color: var(--bg-surface);
+    }
+
+    .data-table {
+      inline-size: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.92rem;
+      text-align: start;
+      table-layout: fixed;
+    }
+
+    .data-table thead th:nth-child(1) { inline-size: 18%; }
+    .data-table thead th:nth-child(2) { inline-size: 27%; }
+    .data-table thead th:nth-child(3) { inline-size: 27%; }
+    .data-table thead th:nth-child(4) { inline-size: 28%; }
+
+    .data-table caption {
+      padding: 0.75rem 1rem;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      text-align: start;
+      background-color: var(--bg-subtle);
+      border-block-end: 1px solid var(--border-subtle);
+    }
+
+    .data-table thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+    }
+
+    .data-table thead th {
+      background-color: var(--table-head-bg);
+      color: var(--table-head-text);
+      font-weight: 700;
+      padding: 0.85rem 0.9rem;
+      text-align: start;
+      border-block-end: 2px solid var(--border-warn);
+      text-wrap: balance;
+    }
+
+    .data-table tbody th,
+    .data-table tbody td {
+      padding: 0.85rem 0.9rem;
+      vertical-align: top;
+      border-block-end: 1px solid var(--border-subtle);
+      line-height: 1.55;
+      overflow-wrap: break-word;
+    }
+
+    .data-table tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      z-index: 1;
+      background-color: var(--bg-surface);
+      font-weight: 700;
+      color: var(--text-heading);
+      border-inline-end: 1px solid var(--border-subtle);
+    }
+
+    .data-table tbody tr:nth-child(even) td,
+    .data-table tbody tr:nth-child(even) th {
+      background-color: var(--table-stripe);
+    }
+
+    .data-table tbody tr:last-child th,
+    .data-table tbody tr:last-child td {
+      border-block-end: 0;
+    }
+
+    /* Localized stacked labels via CSS variables */
+    .data-table--ar {
+      --col-2: "البيانات أو الإذن";
+      --col-3: "الغرض من الاستخدام";
+      --col-4: "المشاركة والتخزين";
+    }
+
+    .data-table--en {
+      --col-2: "Data or Permission";
+      --col-3: "Operational Purpose";
+      --col-4: "Sharing & Storage";
+    }
+
+    @container (width < 640px) {
+      .table-wrapper {
+        max-block-size: none;
+        overflow: visible;
+        border: 0;
+        background: transparent;
+      }
+
+      .data-table {
+        table-layout: auto;
+      }
+
+      .data-table,
+      .data-table caption,
+      .data-table thead,
+      .data-table tbody,
+      .data-table tr,
+      .data-table th,
+      .data-table td {
+        display: block;
+        inline-size: 100%;
+      }
+
+      .data-table caption {
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-md);
+        margin-block-end: 0.75rem;
+      }
+
+      /* Hide table header row from layout & screen readers when stacked */
+      .data-table thead {
+        display: none;
+      }
+
+      .data-table tbody tr {
+        margin-block-end: 0.9rem;
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        background-color: var(--bg-surface);
+      }
+
+      .data-table tbody tr:last-child {
+        margin-block-end: 0;
+      }
+
+      .data-table tbody th {
+        position: static;
+        inset-block-start: auto;
+        inset-inline-start: auto;
+        z-index: auto;
+        background-color: var(--table-head-bg) !important;
+        color: var(--table-head-text);
+        border-inline-end: 0;
+        border-block-end: 2px solid var(--border-warn);
+      }
+
+      .data-table tbody td {
+        background-color: var(--bg-surface) !important;
+        border-block-end: 1px solid var(--border-subtle);
+      }
+
+      .data-table tbody td:last-child {
+        border-block-end: 0;
+      }
+
+      .data-table tbody td::before {
+        display: block;
+        font-size: 0.8rem;
+        font-weight: 800;
+        color: var(--text-accent);
+        margin-block-end: 0.2rem;
+      }
+
+      .data-table tbody td:nth-child(2)::before {
+        content: var(--col-2);
+      }
+      .data-table tbody td:nth-child(3)::before {
+        content: var(--col-3);
+      }
+      .data-table tbody td:nth-child(4)::before {
+        content: var(--col-4);
+      }
+    }
+
+    /* =========================================================================
+       THIRD-PARTY PROVIDER CARDS
+       ========================================================================= */
+    .provider-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+      gap: 0.85rem;
+      margin-block: 1rem;
+      list-style: none;
+      padding: 0;
+    }
+
+    .provider-card {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+    }
+
+    .provider-name {
+      margin: 0 0 0.35rem;
+      font-size: 0.975rem;
+      font-weight: 800;
+      color: var(--text-heading);
+    }
+
+    .provider-card p {
+      margin: 0 0 0.55rem;
+      font-size: 0.885rem;
+      color: var(--text-secondary);
+    }
+
+    .provider-card a {
+      font-size: 0.875rem;
+    }
+
+    /* =========================================================================
+       NATIVE ACCORDION (<details> / <summary> + ::details-content)
+       ========================================================================= */
+    .accordion-toolbar {
+      display: flex;
+      justify-content: flex-end;
+      margin-block-end: 0.75rem;
+    }
+
+    .accordion-toggle-all {
+      appearance: none;
+      background-color: var(--bg-subtle);
+      color: var(--text-heading);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 0.5rem 1rem;
+      min-block-size: 2.75rem;
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .accordion-toggle-all:hover {
+      background-color: var(--bg-warn);
+      border-color: var(--border-warn);
+      color: var(--text-accent);
+    }
+
+    .accordion-toggle-all[aria-expanded="true"] .label-expand,
+    .accordion-toggle-all[aria-expanded="false"] .label-collapse {
+      display: none;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      background-color: var(--bg-subtle);
+      margin-block-end: 0.65rem;
+      overflow: hidden;
+    }
+
+    .faq-item:last-of-type {
+      margin-block-end: 0;
+    }
+
+    .faq-item > summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.95rem 1rem;
+      min-block-size: 3rem;
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--text-heading);
+      cursor: pointer;
+    }
+
+    .faq-item > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item > summary:hover {
+      background-color: var(--bg-warn);
+    }
+
+    .faq-item > summary::before {
+      content: "";
+      inline-size: 1.125rem;
+      block-size: 1.125rem;
+      flex-shrink: 0;
+      background-color: var(--text-accent);
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat center / contain;
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat center / contain;
+      rotate: -90deg;
+    }
+
+    .faq-item > summary:dir(rtl)::before {
+      rotate: 90deg;
+    }
+
+    .faq-item[open] > summary::before {
+      rotate: 0deg;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .faq-item > summary::before {
+        transition: rotate 0.2s ease;
+      }
+    }
+
+    .faq-answer {
+      padding: 0 1rem 1rem;
+      padding-inline-start: 2.75rem;
+      color: var(--text-primary);
+      font-size: 0.95rem;
+    }
+
+    .faq-answer p {
+      margin: 0;
+    }
+
+    .faq-item::details-content {
+      interpolate-size: allow-keywords;
+      overflow: clip;
+      contain: layout;
+    }
+
+    .faq-item:not([open])::details-content {
+      block-size: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .faq-item::details-content {
+        transition: block-size 0.26s ease, content-visibility 0.26s ease;
+        transition-behavior: allow-discrete;
+      }
+    }
+
+    /* =========================================================================
+       CONTACT CARD & ACTION BUTTONS
+       ========================================================================= */
+    .contact-card {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      margin-block-start: 1rem;
+    }
+
+    .contact-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+      gap: 0.9rem;
+      margin: 0;
+    }
+
+    .contact-list dt {
+      font-size: 0.825rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-block-end: 0.2rem;
+    }
+
+    .contact-list dd {
+      margin: 0;
+      font-size: 0.975rem;
+      font-weight: 700;
+      color: var(--text-heading);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-block-start: 1.1rem;
+      padding-block-start: 1rem;
+      border-block-start: 1px solid var(--border-subtle);
+    }
+
+    .btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-block-size: 2.85rem;
+      padding: 0.55rem 1.15rem;
+      border-radius: var(--radius-md);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      line-height: 1.25;
+      border: 1.5px solid transparent;
+    }
+
+    .btn--primary {
+      /* Deepened orange (#B83B00) gives >= 5.7:1 contrast with white label */
+      background-color: #B83B00;
+      color: #FFFFFF;
+    }
+
+    .btn--primary:hover {
+      background-color: #9A3100;
+    }
+
+    .btn--secondary {
+      background-color: var(--bg-surface);
+      color: var(--text-heading);
+      border-color: var(--border-strong);
+    }
+
+    .btn--secondary:hover {
+      border-color: var(--border-warn);
+      color: var(--text-accent);
+    }
+
+    /* =========================================================================
+       FOOTER
+       ========================================================================= */
+    .site-footer {
+      border-block-start: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface);
+      padding-block: 1.75rem;
+      padding-inline: clamp(1rem, 3vw, 2rem);
+      color: var(--text-secondary);
+      font-size: 0.885rem;
+    }
+
+    .footer-inner {
+      max-inline-size: var(--container-max);
+      margin-inline: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .footer-inner p {
+      margin: 0;
+    }
+
+    /* =========================================================================
+       FORCED COLORS MODE (Windows High Contrast)
+       ========================================================================= */
+    @media (forced-colors: active) {
+      .hero,
+      .site-header {
+        background: Canvas;
+        color: CanvasText;
+        border-block-end: 2px solid CanvasText;
+      }
+
+      .hero h1,
+      .hero-subtitle,
+      .hero-eyebrow,
+      .brand-app-name,
+      .meta-pill {
+        color: CanvasText;
+      }
+
+      .highlight-card,
+      .toc-panel,
+      .policy-section,
+      .callout,
+      .provider-card,
+      .faq-item,
+      .contact-card,
+      .meta-pill,
+      .lang-switcher,
+      .print-btn,
+      .btn,
+      .accordion-toggle-all {
+        border: 1px solid ButtonBorder;
+        box-shadow: none;
+      }
+
+      .lang-btn[aria-pressed="true"],
+      .toc-list a[aria-current="location"] {
+        border: 2px solid Highlight;
+      }
+
+      .faq-item > summary::before {
+        forced-color-adjust: none;
+        background-color: ButtonText;
+      }
+    }
+
+    /* =========================================================================
+       PRINT STYLESHEET
+       ========================================================================= */
+    @media print {
+      :root {
+        color-scheme: light;
+      }
+
+      body {
+        background: #FFFFFF;
+        color: #000000;
+        font-size: 11pt;
+      }
+
+      .site-header,
+      .toc-panel,
+      .accordion-toolbar,
+      .contact-actions,
+      .skip-link {
+        display: none !important;
+      }
+
+      .hero {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        border: 1.5pt solid #1F2B42;
+        border-radius: 0;
+        padding: 1rem;
+      }
+
+      .hero::before,
+      .hero::after {
+        display: none;
+      }
+
+      .hero h1,
+      .hero-subtitle,
+      .hero-eyebrow,
+      .meta-pill {
+        color: #000000 !important;
+      }
+
+      .meta-pill {
+        border-color: #666666;
+      }
+
+      .content-grid {
+        display: block;
+      }
+
+      .policy-section,
+      .highlight-card {
+        box-shadow: none;
+        border: 1pt solid #CCCCCC;
+        break-inside: avoid;
+      }
+
+      .table-wrapper {
+        max-block-size: none;
+        overflow: visible;
+      }
+
+      .data-table thead th {
+        background: #EEEEEE !important;
+        color: #000000 !important;
+      }
+
+      .faq-item::details-content {
+        block-size: auto !important;
+        content-visibility: visible !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#policy-title" class="skip-link visually-hidden">
+    <span data-lang-inline="ar">تخطي إلى المحتوى الرئيسي</span>
+    <span data-lang-inline="en" hidden>Skip to main content</span>
+  </a>
+
+  <!-- Centralized screen-reader live announcer -->
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- =========================================================================
+       HEADER BAR
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-lockup">
+        <!-- Official Kazyon logo from assets/images/splash/logo_no_bg.svg -->
+        <svg
+          class="brand-logo"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="64 340 896 342"
+          role="img"
+          aria-labelledby="kazyon-logo-title"
+        >
+          <title id="kazyon-logo-title">Kazyon Biker</title>
+          <path fill="#FFFFFF" fill-rule="evenodd" d="M324.58,475.73c-8.86,0 -16.04,6.09 -16.04,13.6v125.81c0,7.51 7.18,13.6 16.04,13.6c8.86,0 16.03,-6.09 16.03,-13.6V489.34C340.61,481.82 333.44,475.73 324.58,475.73M379.49,514.24l36.44,-0.98l21.38,-32.65c0,0 -41.3,-1.46 -51.02,-0.98c-9.72,0.48 -20.89,0.48 -21.38,16.57C364.42,512.28 379.49,514.24 379.49,514.24M185.12,486.94c-7.66,-16.63 -23.81,-6.82 -23.81,-6.82l-47.62,40.94l0.49,58.47l42.27,37.04c0,0 14.58,13.65 25.27,1.46c12.83,-14.62 -3.89,-25.34 -3.89,-25.34l-46.65,-42.88l47.13,-41.91C178.31,507.9 190.95,499.62 185.12,486.94M265.3,510.82c18.95,-0.98 32.55,15.1 32.55,15.1l1.46,-40.93c0,0 -37.9,-16.08 -66.57,0.98c-28.67,17.05 -43.73,42.88 -42.28,74.06c1.46,31.19 32.56,69.69 69.97,68.23c37.42,-1.46 38.39,-8.78 38.39,-8.78l0.48,-39.96c0,0 -10.69,18.52 -36.93,16.08c-26.23,-2.44 -37.42,-19.98 -38.39,-44.83C223.02,525.93 246.35,511.8 265.3,510.82M88.42,426.52c-8.86,0 -16.04,8.05 -16.04,17.98v166.28c0,9.93 7.18,17.97 16.04,17.97c8.86,0 16.04,-8.04 16.04,-17.97V444.5C104.46,434.57 97.28,426.52 88.42,426.52M448.97,479.63l-80.66,120.36c0,0 -11.18,23.39 7.78,27.78c0,0 10.2,3.41 14.09,0.49l81.15,-124.75C471.33,503.51 477.16,475.25 448.97,479.63M611.28,478.66c-18.95,-6.82 -22.84,9.26 -22.84,9.26L517.49,645.8c0,0 -13.61,21.44 3.4,29.73c17,8.28 24.3,-10.24 24.3,-10.24s68.51,-152.52 68.99,-153.98C614.68,509.85 630.22,485.48 611.28,478.66M696.8,477.69v33.63c0,0 39.85,8.77 36.93,44.34c-2.91,35.57 -35.95,40.44 -35.95,40.44l-0.98,33.14c0,0 73.1,-6.95 69.97,-79.92C763.99,484.45 696.8,477.69 696.8,477.69M469.38,596.1l-45.67,-0.48l-20.89,34.11c0,0 59.28,-0.49 65.6,-0.49c6.32,0 16.03,-0.48 17.98,-15.1C488.34,599.51 469.38,596.1 469.38,596.1M811.96,492.79c0,0 1.95,-16.08 -16.52,-16.08c-18.46,0 -16.03,16.57 -16.03,16.57l-0.49,119.87c0,0 2.91,17.55 19.44,16.08c16.52,-1.46 14.57,-24.36 14.57,-24.36L811.96,492.79zM687.56,510.82l-0.98,-33.14c0,0 -68.42,2.8 -69.49,76.02c-0.96,66.68 69.98,76.02 69.98,76.02l-0.98,-34.11c0,0 -32.07,-5.36 -35.96,-35.58C644.79,518.4 687.56,510.82 687.56,510.82M545.67,560.53l-28.67,-74.07c0,0 -10.2,-15.59 -23.81,-6.82c-13.61,8.77 -4.86,23.88 -4.86,23.88l39.85,97.95L545.67,560.53zM906.72,516.18c-7.29,-13.15 -30.61,-53.11 -86.01,-31.67v38.98c0,0 6.8,-14.62 30.61,-11.69c23.81,2.92 27.7,20.47 26.73,43.37c-0.97,22.9 -0.49,59.94 -0.49,59.94s3.4,16.57 18.46,15.11c15.06,-1.47 15.06,-19.5 14.57,-26.32C910.12,597.07 914,529.34 906.72,516.18"/>
+          <path fill="#FFFFFF" d="M944.9,490.98c-4.36,4.21 -9.59,6.32 -15.69,6.32c-6.3,0 -11.61,-2.16 -15.93,-6.48c-4.32,-4.32 -6.48,-9.62 -6.48,-15.93c0,-6.54 2.33,-11.99 6.99,-16.32c4.38,-4.06 9.51,-6.08 15.41,-6.08c6.18,0 11.46,2.19 15.84,6.56c4.38,4.38 6.56,9.66 6.56,15.84C951.62,481.26 949.38,486.63 944.9,490.98M916.06,461.93c-3.57,3.65 -5.35,7.97 -5.35,12.98c0,5.19 1.82,9.59 5.44,13.22c3.61,3.63 7.97,5.44 13.07,5.44c5.08,0 9.43,-1.82 13.04,-5.47c3.61,-3.67 5.41,-8.07 5.41,-13.19c0,-4.98 -1.79,-9.31 -5.38,-12.98c-3.63,-3.73 -7.98,-5.59 -13.06,-5.59C924.07,456.34 919.69,458.2 916.06,461.93M919.4,487.37v-24.84c1.54,0 3.84,0.01 6.91,0.02c3.07,0.01 4.77,0.03 5.12,0.05c1.96,0.14 3.59,0.57 4.89,1.28c2.21,1.22 3.32,3.19 3.32,5.93c0,2.08 -0.59,3.59 -1.75,4.52c-1.17,0.93 -2.6,1.48 -4.3,1.67c1.56,0.32 2.73,0.81 3.53,1.43c1.46,1.18 2.19,3.04 2.19,5.57v2.21c0,0.25 0.02,0.49 0.05,0.73c0.03,0.25 0.09,0.49 0.18,0.73l0.23,0.7h-6.2c-0.21,-0.79 -0.34,-1.94 -0.41,-3.44c-0.07,-1.5 -0.21,-2.51 -0.41,-3.04c-0.33,-0.87 -0.93,-1.48 -1.82,-1.83c-0.49,-0.2 -1.22,-0.33 -2.22,-0.39l-1.43,-0.09h-1.36v8.78H919.4zM931.25,467.43c-0.89,-0.35 -2.14,-0.52 -3.77,-0.52h-1.58v7.2h2.52c1.52,0 2.71,-0.3 3.56,-0.91c0.85,-0.6 1.28,-1.59 1.28,-2.94C933.26,468.89 932.59,467.95 931.25,467.43"/>
+          <path fill="#F25C19" d="M536.54,493.59V376.53h15.61v12.93c4.2,-5.05 9.07,-8.8 14.58,-11.27c5.52,-2.47 11.8,-3.71 18.84,-3.71c13.72,0 24.87,4.21 33.46,12.61c8.59,8.41 12.89,19.31 12.89,32.71c0,13.45 -4.31,24.36 -12.93,32.71c-8.62,8.36 -19.81,12.53 -33.58,12.53c-6.94,0 -13.1,-1.21 -18.48,-3.63c-5.39,-2.42 -10.31,-6.17 -14.78,-11.27v43.43H536.54zM552.15,419.81c0,9.62 2.84,17.18 8.51,22.7c5.68,5.52 13.4,8.28 23.18,8.28s17.49,-2.75 23.14,-8.24c5.65,-5.49 8.47,-13.07 8.47,-22.74c0,-9.62 -2.83,-17.18 -8.47,-22.7c-5.65,-5.52 -13.36,-8.28 -23.14,-8.28s-17.5,2.77 -23.18,8.32C554.99,402.69 552.15,410.24 552.15,419.81z"/>
+          <path fill="#F25C19" d="M650.37,462.93V346.34h15.61v116.59H650.37z"/>
+          <path fill="#F25C19" d="M773.81,376.53v86.4h-15.45v-14.66c-4.78,5.78 -10.09,10.08 -15.92,12.89c-5.83,2.81 -12.43,4.22 -19.79,4.22c-5.62,0 -10.64,-0.85 -15.06,-2.56c-4.41,-1.71 -8.07,-4.19 -10.96,-7.45c-2.42,-2.84 -4.15,-6.24 -5.2,-10.21c-1.05,-3.97 -1.58,-10.31 -1.58,-19.04v-49.58h15.69v50.21c0,9.14 1.59,15.64 4.77,19.47c3.18,3.84 8.47,5.75 15.88,5.75c9.46,0 17.16,-2.9 23.1,-8.71c5.94,-5.81 8.91,-13.41 8.91,-22.82v-43.91H773.81z"/>
+          <path fill="#F25C19" d="M789.97,434.86h17.18c0.74,5.52 3.28,9.77 7.65,12.77c4.36,3 10.25,4.49 17.66,4.49c8.51,0 15.13,-1.16 19.86,-3.47c4.73,-2.31 7.09,-5.52 7.09,-9.62c0,-3 -1.1,-5.27 -3.31,-6.82c-2.21,-1.55 -6.33,-2.82 -12.38,-3.82l-19.31,-3.39c-11.88,-2 -19.9,-4.73 -24.08,-8.2c-4.18,-3.47 -6.27,-8.64 -6.27,-15.53c0,-9.04 3.3,-15.91 9.89,-20.61c6.59,-4.7 16.25,-7.06 28.97,-7.06c12.77,0 22.53,2.43 29.28,7.29c6.75,4.86 10.13,11.86 10.13,21.01v0.63h-15.21c-0.53,-5.31 -2.84,-9.25 -6.94,-11.82c-4.1,-2.57 -10.12,-3.86 -18.05,-3.86c-7.25,0 -12.78,1 -16.59,3c-3.81,2 -5.71,4.89 -5.71,8.67c0,3.31 1.16,5.79 3.47,7.45c2.31,1.66 7.62,3.19 15.92,4.61l18.76,3.07c10.35,1.73 17.54,4.43 21.56,8.08c4.02,3.65 6.03,9.1 6.03,16.36c0,8.93 -3.72,15.82 -11.15,20.65c-7.44,4.83 -18.09,7.25 -31.96,7.25c-13.4,0 -23.58,-2.55 -30.55,-7.65C794.95,453.26 790.97,445.43 789.97,434.86z"/>
+        </svg>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-app-name">
+          <span data-lang-inline="ar">كازيون بايكر</span>
+          <span data-lang-inline="en" hidden>Kazyon Biker</span>
+        </span>
+      </div>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language / اللغة">
+          <button
+            type="button"
+            class="lang-btn"
+            id="btn-lang-ar"
+            lang="ar"
+            data-set-lang="ar"
+            aria-pressed="true"
+          >العربية</button>
+          <button
+            type="button"
+            class="lang-btn"
+            id="btn-lang-en"
+            lang="en"
+            data-set-lang="en"
+            aria-pressed="false"
+          >English</button>
+        </div>
+
+        <button type="button" class="print-btn js-only" id="btn-print">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+          <span data-lang-inline="ar">طباعة</span>
+          <span data-lang-inline="en" hidden>Print</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       MAIN CONTENT
+       ========================================================================= -->
+  <main>
+    <!-- Hero Banner (single H1 on page) -->
+    <div class="hero">
+      <div class="hero-inner">
+        <div class="hero-eyebrow">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          <span data-lang-inline="ar">وثيقة الخصوصية وحماية البيانات</span>
+          <span data-lang-inline="en" hidden>Privacy &amp; Data Protection</span>
+        </div>
+
+        <h1 id="policy-title" tabindex="-1">
+          <span data-lang-inline="ar">سياسة الخصوصية — تطبيق كازيون بايكر</span>
+          <span data-lang-inline="en" hidden>Privacy Policy — Kazyon Biker</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          <span data-lang-inline="ar">
+            توضح هذه السياسة كيفية جمع واستخدام وحماية البيانات في تطبيق <strong>كازيون بايكر</strong> المخصّص لمناديب التوصيل ومحضّري الطلبات العاملين مع كازيون في جمهورية مصر العربية.
+          </span>
+          <span data-lang-inline="en" hidden>
+            This policy explains how the <strong>Kazyon Biker</strong> mobile application collects, uses, and protects information for delivery riders and order pickers operating with Kazyon in Egypt.
+          </span>
+        </p>
+
+        <ul class="hero-meta" role="list">
+          <li class="meta-pill">
+            <span data-lang-inline="ar"><strong>تاريخ السريان:</strong> <span data-config="effectiveDateAr">1 ديسمبر 2026</span></span>
+            <span data-lang-inline="en" hidden><strong>Effective Date:</strong> <span data-config="effectiveDateEn">December 1, 2026</span></span>
+          </li>
+          <li class="meta-pill">
+            <span data-lang-inline="ar"><strong>معرّف التطبيق:</strong> <code>com.kazyon.biker</code></span>
+            <span data-lang-inline="en" hidden><strong>App ID:</strong> <code>com.kazyon.biker</code></span>
+          </li>
+          <li class="meta-pill">
+            <span data-lang-inline="ar"><strong>المنصات:</strong> Android و iOS</span>
+            <span data-lang-inline="en" hidden><strong>Platforms:</strong> Android &amp; iOS</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- =======================================================================
+         ARABIC PANE (Default — RTL)
+         ======================================================================= -->
+    <div class="page-container" id="pane-ar" data-lang-pane="ar" lang="ar" dir="rtl">
+      <!-- At-a-glance Summary Cards -->
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-head">
+            <span class="icon-badge icon-badge--orange" aria-hidden="true">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            <p class="highlight-title">تتبع الموقع أثناء الوردية فقط</p>
+          </div>
+          <p>يُستخدم الموقع الجغرافي في الواجهة والخلفية فقط خلال الوردية النشطة للتحقق من نطاق الفرع وتوجيه الطلبات، ويتوقف فور إنهاء الوردية.</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-head">
+            <span class="icon-badge icon-badge--info" aria-hidden="true">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </span>
+            <p class="highlight-title">الكاميرا لمسح الباركود دون تخزين</p>
+          </div>
+          <p>تُستخدم الكاميرا لقراءة باركود المنتجات لحظياً على جهازك أثناء التحضير ولا يتم حفظ أو رفع أي صور أو مقاطع فيديو.</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-head">
+            <span class="icon-badge icon-badge--success" aria-hidden="true">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </span>
+            <p class="highlight-title">لا إعلانات ولا بيع للبيانات</p>
+          </div>
+          <p>تطبيق تشغيلي مخصّص لفريق العمل بحسابات مُنشأة من الإدارة؛ لا نعرض إعلانات ولا نبيع أو نؤجّر بياناتك الشخصية لأي طرف ثالث.</p>
+        </div>
+      </div>
+
+      <div class="content-grid">
+        <!-- Sticky Table of Contents -->
+        <aside class="toc-panel">
+          <p class="toc-title" id="ar-toc-heading">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/>
+              <line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>
+            </svg>
+            جدول المحتويات
+          </p>
+          <nav aria-labelledby="ar-toc-heading">
+            <ul class="toc-list">
+              <li><a href="#ar-overview">1. النطاق والفئة المستهدفة</a></li>
+              <li><a href="#ar-data-collected">2. البيانات التي نجمعها والأذونات</a></li>
+              <li><a href="#ar-location">3. الإفصاح البارز عن الموقع الجغرافي</a></li>
+              <li><a href="#ar-camera">4. استخدام الكاميرا وماسح الباركود</a></li>
+              <li><a href="#ar-usage">5. كيف نستخدم بياناتك</a></li>
+              <li><a href="#ar-third-parties">6. مزودو الخدمات والأطراف الثالثة</a></li>
+              <li><a href="#ar-security">7. أمن البيانات والاحتفاظ بها</a></li>
+              <li><a href="#ar-deletion">8. حقوقك وطلب حذف الحساب والبيانات</a></li>
+              <li><a href="#ar-children">9. خصوصية الأطفال والتعديلات</a></li>
+              <li><a href="#ar-faq">10. أسئلة شائعة</a></li>
+              <li><a href="#ar-contact">11. التواصل معنا</a></li>
+            </ul>
+          </nav>
+        </aside>
+
+        <!-- Main Policy Article (Arabic) -->
+        <article class="policy-article">
+          <!-- 1. Overview -->
+          <section class="policy-section" id="ar-overview">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">01</span>
+              <h2>النطاق والفئة المستهدفة</h2>
+            </div>
+            <p>
+              تحكم سياسة الخصوصية هذه استخدام تطبيق الهاتف المحمول <strong>كازيون بايكر (Kazyon Biker)</strong> بمعرّف الحزمة <code>com.kazyon.biker</code> على نظامَي Android و iOS، والذي تديره <strong><span data-config="legalEntityAr">كازيون مصر (Kazyon Egypt)</span></strong> («كازيون» أو «نحن»).
+            </p>
+            <p>
+              صُمّم التطبيق حصرياً لفرق العمليات والتوصيل المعتمدين لدى كازيون — بما يشمل <strong>مناديب التوصيل (Bikers)</strong> و<strong>محضّري الطلبات (Pickers)</strong> — لإدارة الورديات، وتحضير الطلبات، ومسح الباركود، وتوصيل طلبات العملاء، ومتابعة جداول العمل ودورات التسوية والفوترة.
+            </p>
+            <p>
+              لا يتيح التطبيق إنشاء حسابات عامة ذاتياً؛ بل يتم إنشاء الحسابات وتفعيلها وإيقافها عبر إدارة العمليات والموارد البشرية في كازيون.
+            </p>
+          </section>
+
+          <!-- 2. Data & Permissions Table -->
+          <section class="policy-section" id="ar-data-collected">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">02</span>
+              <h2>البيانات التي نجمعها والأذونات المطلوبة</h2>
+            </div>
+            <p>
+              نجمع الحد الأدنى اللازم من البيانات لتشغيل منظومة التحضير والتوصيل بدقة وأمان. يوضح الجدول التالي فئات البيانات والأذونات المستخدمة داخل التطبيق بما يتوافق مع متطلبات أمان البيانات في Google Play وخصوصية التطبيقات في App Store:
+            </p>
+
+            <div class="table-container">
+            <div tabindex="0" role="region" aria-labelledby="ar-data-table-caption" class="table-wrapper">
+              <table class="data-table data-table--ar">
+                <caption id="ar-data-table-caption">ملخص فئات البيانات والأذونات في تطبيق كازيون بايكر</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">الفئة</th>
+                    <th scope="col">البيانات أو الإذن</th>
+                    <th scope="col">الغرض من الاستخدام</th>
+                    <th scope="col">المشاركة والتخزين</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">الحساب والملف الشخصي</th>
+                    <td>معرّف المستخدم، اسم المستخدم، الاسم الأول والأخير، رقم الهاتف، البريد الإلكتروني (إن وجد)، الدور الوظيفي (مندوب / محضّر)، حالة الوردية والاستراحة، وكلمة المرور المشفّرة.</td>
+                    <td>تسجيل الدخول الآمن، تعيين كلمة المرور الأولى وتغييرها، عرض بيانات الملف الشخصي، وتخصيص واجهة الدور الوظيفي.</td>
+                    <td>تُشفّر كلمة المرور بتقنية RSA-OAEP قبل الإرسال، وتُحفظ رموز الجلسة (<code>accessToken</code> / <code>refreshToken</code>) في التخزين المشفّر للنظام (Keychain / EncryptedSharedPreferences). لا تُباع لأي طرف.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">الموقع الجغرافي الدقيق (أثناء الاستخدام والخلفية)</th>
+                    <td>إحداثيات GPS (خط العرض والطول)، دقة الموقع، الطابع الزمني، وحالة محاكاة الموقع (Mock Location).</td>
+                    <td>التحقق من وجودك داخل نطاق الفرع عند بدء الوردية، توجيه الطلبات القريبة، حساب المسافات، ومنع تزييف الموقع أثناء الوردية النشطة فقط.</td>
+                    <td>تُرسل لحظياً لخوادم كازيون عبر Socket.IO (وتُخزّن مؤقتاً محلياً عند انقطاع الشبكة لحين الإرسال). لا تُجمع خارج الوردية.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">الكاميرا</th>
+                    <td>إذن الكاميرا (<code>CAMERA</code> / <code>NSCameraUsageDescription</code>) عبر ماسح الباركود المدمج.</td>
+                    <td>قراءة باركود المنتجات والطلبات أثناء عملية التحضير (Picking) لمطابقتها مع عناصر الطلب.</td>
+                    <td>تُعالج إطارات الكاميرا لحظياً على جهازك فقط. لا يتم حفظ أو رفع أي صور أو مقاطع فيديو.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">بيانات العمليات والطلبات والفوترة</th>
+                    <td>الطلبات المُسندة، حالات التحضير والاستلام والتوصيل، العناصر الناقصة والبدائل، جداول الورديات، طلبات الاستراحة، دورات الفوترة، وملخصات التحصيل النقدي.</td>
+                    <td>تنفيذ الطلبات، توثيق خطوات التحضير والتسليم، وحساب مستحقات وتسويات المندوب والمحضّر.</td>
+                    <td>مُخزّنة على خوادم كازيون الآمنة وتُعرض لك داخل التطبيق لتنفيذ عملك ومتابعة مستحقاتك.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">إشعارات الدفع والأعطال والتشخيص</th>
+                    <td>رمز جهاز الإشعارات (FCM Token)، تقارير الأعطال (Crashlytics)، أحداث تشغيلية غير شخصية، إعدادات التتبع، حالة الاتصال بالإنترنت، وإصدار التطبيق.</td>
+                    <td>إرسال تنبيهات الطلبات والورديات والاستراحات، إصلاح الأعطال وتحسين الاستقرار، التحقق من التحديثات الإجبارية، وتطبيق تحديثات التشغيل السريعة.</td>
+                    <td>عبر خدمات Google Firebase و Shorebird دون تضمين بيانات حساسة مثل أرقام الهواتف أو كلمات المرور أو الإحداثيات في سجلات الأعطال.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">أذونات مساعدة للنظام</th>
+                    <td>إذن الإشعارات، خدمة المقدمة على Android، استثناء تحسين البطارية الاختياري (Android)، وفتح تطبيق الاتصال/الخرائط الخارجي.</td>
+                    <td>إظهار إشعار الوردية النشطة وتنبيهات الطلبات، منع إيقاف التتبع تلقائياً أثناء الوردية، وإتاحة الاتصال بالعميل أو فتح اتجاهات التوصيل.</td>
+                    <td>تعمل محلياً على جهازك فقط. الاتصال بالعميل يفتح لوحة الاتصال الافتراضية دون قراءة سجل مكالماتك.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            </div>
+
+            <h3>التزامات التعامل مع بيانات عملاء كازيون</h3>
+            <p>
+              أثناء تنفيذ الطلبات، يعرض التطبيق اسم العميل وعنوان التوصيل ورقم هاتفه فقط لتمكينك من إتمام التوصيل أو التواصل معه عبر تطبيق الهاتف بالنظام. يُحظر تماماً نسخ أو حفظ أو استخدام بيانات العملاء لأي غرض خارج تنفيذ الطلب المُسند إليك.
+            </p>
+          </section>
+
+          <!-- 3. Prominent Background Location Disclosure -->
+          <section class="policy-section" id="ar-location">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">03</span>
+              <h2>الإفصاح البارز عن الموقع الجغرافي (في الواجهة والخلفية)</h2>
+            </div>
+
+            <div class="callout callout--warn">
+              <svg class="icon callout-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+              </svg>
+              <div class="callout-body">
+                <p class="callout-title">إفصاح مهم حول تتبع الموقع في الخلفية</p>
+                <p>
+                  يجمع تطبيق <strong>كازيون بايكر</strong> بيانات الموقع الجغرافي الدقيق حتى عندما يكون التطبيق في الخلفية أو الشاشة مغلقة <strong>وذلك حصرياً أثناء وجودك في وردية عمل نشطة</strong>، لتمكين التحقق من البقاء داخل نطاق الفرع (Hub Zone)، وإسناد الطلبات القريبة، وتحديث حالة التوصيل.
+                </p>
+              </div>
+            </div>
+
+            <ul>
+              <li><strong>متى يبدأ التتبع:</strong> نتحقق من موقعك لمرة واحدة عند الضغط على «بدء العمل» للتأكد من وجودك داخل نطاق الفرع، ثم يبدأ التتبع المستمر فور تفعيل الوردية.</li>
+              <li><strong>الشفافية المرئية:</strong> على نظام <strong>Android</strong> يعمل التتبع عبر خدمة مقدمة (Foreground Service) مصحوبة بإشعار دائم يوضح أنك جاهز لاستقبال الطلبات ويتيح لك «إنهاء الوردية» مباشرة. على نظام <strong>iOS</strong> يظهر مؤشر الموقع الأزرق الخاص بالنظام طوال فترة التتبع في الخلفية.</li>
+              <li><strong>متى يتوقف التتبع:</strong> يتوقف جمع وإرسال بيانات الموقع تلقائياً وفورياً عند إنهاء الوردية أو تسجيل الخروج.</li>
+              <li><strong>التخزين المؤقت عند انقطاع الإنترنت:</strong> إذا انقطع الاتصال مؤقتاً أثناء الوردية، يحتفظ التطبيق بآخر تحديثات الموقع في مخزن محلي مؤقت لإرسالها فور عودة الاتصال ثم يتم تفريغها.</li>
+              <li><strong>كشف تزييف الموقع (Mock Location):</strong> يفحص التطبيق ما إذا كانت إحداثيات الموقع مُحاكاة برمجياً للحفاظ على عدالة توزيع الطلبات وسلامة العمليات.</li>
+              <li><strong>استثناء تحسين البطارية (Android):</strong> قد يطلب التطبيق بشكل اختياري استثناءه من قيود البطارية لمنع النظام من إيقاف خدمة الموقع أثناء الوردية، ويمكنك تعديل هذا الإعداد في أي وقت من إعدادات جهازك.</li>
+            </ul>
+          </section>
+
+          <!-- 4. Camera -->
+          <section class="policy-section" id="ar-camera">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">04</span>
+              <h2>استخدام الكاميرا وماسح الباركود</h2>
+            </div>
+            <p>
+              يطلب التطبيق إذن الوصول إلى الكاميرا فقط عند فتح شاشة <strong>ماسح الباركود</strong> أثناء تحضير الطلبات (<code>IN_PICKING</code>) لمطابقة باركود المنتجات مع بنود الطلب.
+            </p>
+            <ul>
+              <li>تتم قراءة وفك ترميز الباركود محلياً وفورياً على جهازك؛ ولا يقوم التطبيق بالتقاط أو حفظ أو رفع أي صور أو لقطات فيديو إلى خوادمنا أو إلى معرض صور جهازك.</li>
+              <li>استخدام الماسح اختياري؛ ولا يتم تفعيل الكاميرا مطلقاً في الخلفية أو خارج شاشة المسح.</li>
+              <li>يمكنك سحب إذن الكاميرا في أي وقت من إعدادات النظام.</li>
+            </ul>
+          </section>
+
+          <!-- 5. How We Use Data -->
+          <section class="policy-section" id="ar-usage">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">05</span>
+              <h2>كيف نستخدم بياناتك</h2>
+            </div>
+            <p>نستخدم البيانات الموضحة أعلاه حصراً للأغراض التشغيلية والأمنية التالية:</p>
+            <ul>
+              <li>التحقق من هويتك وإدارة جلستك وتأمين حساب العمل الخاص بك.</li>
+              <li>التحقق من وجودك ضمن نطاق الفرع المخصّص لك وإدارة بدء وإنهاء الورديات والاستراحات.</li>
+              <li>توزيع الطلبات، ومتابعة خطوات التحضير والاستلام والتوصيل، وعرض تفاصيل الطلب والعنوان والاتجاهات.</li>
+              <li>حساب وإظهار دورات الفوترة وملخصات الطلبات والمبالغ النقدية المطلوب تحصيلها.</li>
+              <li>إرسال الإشعارات الفورية والتنبيهات الصوتية للطلبات الجديدة وتعديلات العملاء والورديات.</li>
+              <li>تشخيص الأعطال التقنية وتحسين أداء التطبيق وضمان تشغيل أحدث إصدار متوافق.</li>
+              <li>الالتزام بالمتطلبات القانونية والتنظيمية والضريبية المعمول بها في جمهورية مصر العربية.</li>
+            </ul>
+            <p>
+              <strong>ما لا نفعله ببياناتك:</strong> لا نستخدم بياناتك لأغراض الدعاية أو الإعلانات المستهدفة، ولا نبيع أو نؤجّر بياناتك الشخصية لأي جهة خارجية.
+            </p>
+          </section>
+
+          <!-- 6. Third-Party Services -->
+          <section class="policy-section" id="ar-third-parties">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">06</span>
+              <h2>مزودو الخدمات والأطراف الثالثة</h2>
+            </div>
+            <p>
+              نستعين بمزودي خدمات تقنية موثوقين لتشغيل الخرائط والإشعارات والتشخيص والتحديثات. يعالج كل مزود البيانات وفقاً لسياسة الخصوصية الخاصة به وبالقدر اللازم لتقديم خدمته:
+            </p>
+            <ul class="provider-grid" role="list">
+              <li class="provider-card">
+                <p class="provider-name">Google Firebase</p>
+                <p>إشعارات الدفع (FCM)، تقارير الأعطال (Crashlytics)، التحليلات التشغيلية غير الشخصية (Analytics)، وإعدادات التتبع (Cloud Firestore).</p>
+                <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Firebase</a>
+              </li>
+              <li class="provider-card">
+                <p class="provider-name">Google Maps Platform</p>
+                <p>عرض خرائط نطاق الفرع، مناطق التوصيل، وحساب المسارات والاتجاهات على iOS وأجهزة Android المزوّدة بخدمات Google.</p>
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>
+              </li>
+              <li class="provider-card">
+                <p class="provider-name">Mapbox Maps SDK</p>
+                <p>مزوّد خرائط بديل يُستخدم حصرياً على أجهزة Android غير المزوّدة بخدمات Google Play لعرض خريطة الفرع ونطاق التوصيل.</p>
+                <a href="https://www.mapbox.com/legal/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Mapbox</a>
+              </li>
+              <li class="provider-card">
+                <p class="provider-name">Shorebird</p>
+                <p>توزيع إصلاحات وتحديثات شيفرة التطبيق (OTA Patches) لضمان استقرار التطبيق وأمانه دون نقل بيانات شخصية.</p>
+                <a href="https://shorebird.dev/privacy/" target="_blank" rel="noopener noreferrer">سياسة خصوصية Shorebird</a>
+              </li>
+            </ul>
+            <p>
+              قد نُفصح عن المعلومات أيضاً إذا كان ذلك مطلوباً بموجب قانون أو أمر قضائي أو طلب رسمي من جهة حكومية مختصة في جمهورية مصر العربية.
+            </p>
+          </section>
+
+          <!-- 7. Security & Retention -->
+          <section class="policy-section" id="ar-security">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">07</span>
+              <h2>أمن البيانات والاحتفاظ بها</h2>
+            </div>
+            <h3>إجراءات الحماية</h3>
+            <ul>
+              <li><strong>التشفير أثناء النقل:</strong> تتم جميع اتصالات التطبيق بخوادم كازيون عبر بروتوكول HTTPS/TLS المشفّر، مع تشفير إضافي لكلمات المرور باستخدام خوارزمية RSA-OAEP قبل الإرسال.</li>
+              <li><strong>التخزين الآمن على الجهاز:</strong> تُخزّن رموز المصادقة وبيانات الجلسة الحساسة داخل مخزن النظام المشفّر (iOS Keychain / Android EncryptedSharedPreferences) ولا تُكتب في ملفات نصية غير محمية.</li>
+              <li><strong>حجب البيانات الشخصية في السجلات:</strong> يتم حجب البيانات التعريفية الحساسة (كلمات المرور، رموز الدخول، أرقام الهواتف، الإحداثيات) من سجلات التشخيص والأعطال في نسخ الإنتاج.</li>
+              <li><strong>المسح الفوري عند تسجيل الخروج:</strong> يؤدي تسجيل الخروج أو انتهاء الجلسة إلى مسح رموز الدخول والبيانات المحلية المؤقتة الخاصة بالمستخدم من الجهاز تلقائياً.</li>
+            </ul>
+
+            <h3>مدة الاحتفاظ بالبيانات</h3>
+            <p>
+              نحتفظ ببيانات حسابك وسجلات الورديات والطلبات والتسويات المالية طوال فترة عملك أو تعاقدك مع كازيون، وبعد ذلك للمدة التي تقتضيها قوانين العمل والضرائب والمحاسبة والتدقيق التشغيلي في جمهورية مصر العربية، ثم تُحذف البيانات أو تُزال هويتها بشكل آمن.
+            </p>
+          </section>
+
+          <!-- 8. Rights & Account / Data Deletion -->
+          <section class="policy-section" id="ar-deletion">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">08</span>
+              <h2>حقوقك وطلب حذف الحساب والبيانات</h2>
+            </div>
+            <p>
+              بموجب <strong>قانون حماية البيانات الشخصية المصري رقم 151 لسنة 2020</strong>، يحق لك ممارسة الحقوق التالية فيما يتعلق ببياناتك الشخصية:
+            </p>
+            <ul>
+              <li><strong>حق الاطلاع والوصول:</strong> معرفة البيانات الشخصية المحفوظة لدينا والحصول على نسخة منها.</li>
+              <li><strong>حق التصحيح والتحديث:</strong> طلب تعديل أي بيانات غير دقيقة أو ناقصة في ملفك الشخصي.</li>
+              <li><strong>حق سحب الأذونات:</strong> إلغاء أذونات الموقع أو الكاميرا أو الإشعارات في أي وقت من إعدادات جهازك (مع العلم أن الموقع مطلوب لبدء وتشغيل الوردية).</li>
+              <li><strong>حق طلب الحذف أو إيقاف الحساب:</strong> طلب إيقاف حسابك وحذف بياناتك الشخصية التي لم يعد القانون يلزمنا بالاحتفاظ بها.</li>
+            </ul>
+
+            <div class="callout callout--info" id="ar-deletion-guide">
+              <svg class="icon callout-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+              </svg>
+              <div class="callout-body">
+                <p class="callout-title">كيفية تقديم طلب حذف الحساب أو البيانات</p>
+                <p>
+                  نظراً لأن حسابات <strong>كازيون بايكر</strong> تُدار مؤسسياً من قبل كازيون، يمكنك طلب حذف حسابك أو بياناتك الشخصية عبر إرسال بريد إلكتروني إلى <a data-config-mailto href="mailto:privacy@kazyon.com"><span data-config="contactEmail">privacy@kazyon.com</span></a> بعنوان <strong>«طلب حذف حساب كازيون بايكر»</strong> متضمناً اسم المستخدم ورقم الهاتف المسجّل، أو عبر التواصل مع مشرف الفرع / إدارة الموارد البشرية. نتحقق من هويتك ونُعالج الطلب خلال <strong>30 يوماً</strong> مع إخطارك بالنتيجة وبيان أي سجلات مالية أو ضريبية يستوجب القانون الاحتفاظ بها.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 9. Children & Changes -->
+          <section class="policy-section" id="ar-children">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">09</span>
+              <h2>خصوصية الأطفال والتعديلات على هذه السياسة</h2>
+            </div>
+            <h3>خصوصية الأطفال</h3>
+            <p>
+              تطبيق كازيون بايكر هو أداة عمل مخصّصة للبالغين المصرّح لهم بالعمل (18 عاماً فأكثر) ولا يُوجّه للأطفال أو القاصرين، ولا نجمع عن علم أي بيانات من أشخاص دون سن 18 عاماً.
+            </p>
+            <h3>التحديثات على سياسة الخصوصية</h3>
+            <p>
+              قد نقوم بتحديث هذه السياسة من وقت لآخر لتعكس تغييرات في ميزات التطبيق أو المتطلبات القانونية. سننشر النسخة المحدّثة على هذه الصفحة مع تعديل «تاريخ السريان» في أعلى الوثيقة، وفي حال إجراء تغييرات جوهرية سنُخطر المستخدمين عبر التطبيق أو القنوات التشغيلية المعتمدة.
+            </p>
+          </section>
+
+          <!-- 10. FAQ Accordion -->
+          <section class="policy-section accordion" id="ar-faq" aria-labelledby="ar-faq-heading">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">10</span>
+              <h2 id="ar-faq-heading">أسئلة شائعة</h2>
+            </div>
+
+            <div class="accordion-toolbar js-only">
+              <button
+                type="button"
+                class="accordion-toggle-all"
+                commandfor="ar-faq"
+                command="--toggle-all"
+                aria-expanded="false"
+              >
+                <span class="label-expand">فتح جميع الأسئلة</span>
+                <span class="label-collapse">طيّ جميع الأسئلة</span>
+              </button>
+            </div>
+
+            <details class="faq-item">
+              <summary>هل يتتبع التطبيق موقعي بعد انتهاء الوردية أو في أيام الإجازة؟</summary>
+              <div class="faq-answer">
+                <p>لا. يتم جمع الموقع الجغرافي فقط عند التحقق من موقعك لبدء الوردية وخلال فترة الوردية النشطة. بمجرد الضغط على «إنهاء الوردية» أو تسجيل الخروج، تتوقف خدمة الموقع في الخلفية فوراً.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>هل يحفظ التطبيق صور الكاميرا عند مسح باركود المنتجات؟</summary>
+              <div class="faq-answer">
+                <p>لا. تُستخدم الكاميرا لقراءة رقم الباركود لحظياً داخل التطبيق لمطابقته مع عناصر الطلب ولا يتم حفظ أي صور أو فيديوهات على جهازك أو رفعها إلى خوادمنا.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>لماذا يحتاج التطبيق إلى إذن «السماح دائماً» بالموقع وإشعار مستمر على Android؟</summary>
+              <div class="faq-answer">
+                <p>أثناء التوصيل أو التحرك داخل نطاق الفرع قد تنتقل إلى تطبيق الخرائط أو تغلق شاشة الهاتف. يضمن إذن الموقع في الخلفية وإشعار خدمة المقدمة استمرار استقبالك للطلبات بدقة دون انقطاع، مع إتاحة إيقاف التتبع في أي لحظة بإنهاء الوردية.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>كيف أغيّر لغة التطبيق أو أحذف بيانات الجلسة من جهازي؟</summary>
+              <div class="faq-answer">
+                <p>يمكنك التبديل بين العربية والإنجليزية من شاشة الملف الشخصي داخل التطبيق. وعند تسجيل الخروج يتم مسح رموز الدخول والبيانات المؤقتة من جهازك تلقائياً. ولحذف حسابك بشكل نهائي راجع قسم «طلب حذف الحساب والبيانات» أعلاه.</p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 11. Contact -->
+          <section class="policy-section" id="ar-contact">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">11</span>
+              <h2>التواصل معنا</h2>
+            </div>
+            <p>
+              إذا كانت لديك أي أسئلة أو استفسارات حول سياسة الخصوصية هذه أو طريقة معالجة بياناتك الشخصية، يمكنك التواصل معنا عبر البيانات التالية:
+            </p>
+
+            <div class="contact-card">
+              <dl class="contact-list">
+                <div>
+                  <dt>الجهة المسؤولة عن البيانات</dt>
+                  <dd><span data-config="legalEntityAr">كازيون مصر (Kazyon Egypt)</span></dd>
+                </div>
+                <div>
+                  <dt>البريد الإلكتروني للخصوصية</dt>
+                  <dd><a data-config-mailto href="mailto:privacy@kazyon.com"><span data-config="contactEmail">privacy@kazyon.com</span></a></dd>
+                </div>
+                <div>
+                  <dt>الدولة والاختصاص القانوني</dt>
+                  <dd><span data-config="addressAr">جمهورية مصر العربية</span></dd>
+                </div>
+                <div>
+                  <dt>اسم التطبيق ومعرّفه</dt>
+                  <dd>كازيون بايكر (<code>com.kazyon.biker</code>)</dd>
+                </div>
+              </dl>
+
+              <div class="contact-actions">
+                <a class="btn btn--primary" data-config-mailto href="mailto:privacy@kazyon.com">
+                  <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                  مراسلة فريق الخصوصية
+                </a>
+                <button type="button" class="btn btn--secondary js-only" data-copy-email>
+                  <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span data-copy-label>نسخ البريد الإلكتروني</span>
+                </button>
+              </div>
+            </div>
+          </section>
+        </article>
+      </div>
+    </div>
+
+    <!-- =======================================================================
+         ENGLISH PANE (LTR)
+         ======================================================================= -->
+    <div class="page-container" id="pane-en" data-lang-pane="en" lang="en" dir="ltr" hidden>
+      <!-- At-a-glance Summary Cards -->
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-head">
+            <span class="icon-badge icon-badge--orange" aria-hidden="true">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            <p class="highlight-title">Location Only During Active Shifts</p>
+          </div>
+          <p>Foreground and background GPS is used strictly while you are on an active shift to verify hub-zone presence and dispatch orders, and stops as soon as your shift ends.</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-head">
+            <span class="icon-badge icon-badge--info" aria-hidden="true">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+            </span>
+            <p class="highlight-title">On-Device Barcode Scanning Only</p>
+          </div>
+          <p>Camera access is used solely to decode product barcodes in real time on your device during picking. No photos or videos are saved or uploaded.</p>
+        </div>
+
+        <div class="highlight-card">
+          <div class="highlight-head">
+            <span class="icon-badge icon-badge--success" aria-hidden="true">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </span>
+            <p class="highlight-title">No Ads &amp; No Sale of Personal Data</p>
+          </div>
+          <p>Kazyon Biker is a company-provisioned workforce application. We display no third-party ads and never sell or rent your personal information.</p>
+        </div>
+      </div>
+
+      <div class="content-grid">
+        <!-- Sticky Table of Contents -->
+        <aside class="toc-panel">
+          <p class="toc-title" id="en-toc-heading">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/>
+              <line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>
+            </svg>
+            Table of Contents
+          </p>
+          <nav aria-labelledby="en-toc-heading">
+            <ul class="toc-list">
+              <li><a href="#en-overview">1. Scope &amp; Intended Users</a></li>
+              <li><a href="#en-data-collected">2. Data Collected &amp; Permissions</a></li>
+              <li><a href="#en-location">3. Prominent Location Disclosure</a></li>
+              <li><a href="#en-camera">4. Camera &amp; Barcode Scanner</a></li>
+              <li><a href="#en-usage">5. How We Use Information</a></li>
+              <li><a href="#en-third-parties">6. Third-Party Service Providers</a></li>
+              <li><a href="#en-security">7. Data Security &amp; Retention</a></li>
+              <li><a href="#en-deletion">8. Your Rights &amp; Account Deletion</a></li>
+              <li><a href="#en-children">9. Children's Privacy &amp; Updates</a></li>
+              <li><a href="#en-faq">10. Frequently Asked Questions</a></li>
+              <li><a href="#en-contact">11. Contact Us</a></li>
+            </ul>
+          </nav>
+        </aside>
+
+        <!-- Main Policy Article (English) -->
+        <article class="policy-article">
+          <!-- 1. Overview -->
+          <section class="policy-section" id="en-overview">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">01</span>
+              <h2>Scope &amp; Intended Users</h2>
+            </div>
+            <p>
+              This Privacy Policy governs your use of the <strong>Kazyon Biker</strong> mobile application (application ID <code>com.kazyon.biker</code> on Android and iOS), operated by <strong><span data-config="legalEntityEn">Kazyon Egypt</span></strong> ("Kazyon", "we", "us", or "our").
+            </p>
+            <p>
+              Kazyon Biker is a dedicated operational workforce application designed exclusively for authorized Kazyon <strong>delivery riders ("Bikers")</strong> and <strong>store order pickers ("Pickers")</strong> in Egypt to manage shifts, pick and scan customer orders, complete deliveries, and view shift schedules and billing cycles.
+            </p>
+            <p>
+              The app does not offer public self-registration. Accounts are provisioned, managed, and deactivated by Kazyon operations and HR administration.
+            </p>
+          </section>
+
+          <!-- 2. Data & Permissions Table -->
+          <section class="policy-section" id="en-data-collected">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">02</span>
+              <h2>Data Collected &amp; App Permissions</h2>
+            </div>
+            <p>
+              We collect only the information strictly necessary to operate order picking, dispatch, delivery tracking, and rider settlement safely. The table below summarizes each data category and permission in alignment with Google Play Data Safety and Apple App Store Privacy disclosures:
+            </p>
+
+            <div class="table-container">
+            <div tabindex="0" role="region" aria-labelledby="en-data-table-caption" class="table-wrapper">
+              <table class="data-table data-table--en">
+                <caption id="en-data-table-caption">Summary of data categories and permissions in Kazyon Biker</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Category</th>
+                    <th scope="col">Data or Permission</th>
+                    <th scope="col">Operational Purpose</th>
+                    <th scope="col">Sharing &amp; Storage</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Account &amp; Profile</th>
+                    <td>User ID, username, first and last name, phone number, optional email address, workforce role (Biker / Picker), shift &amp; break status, and encrypted login credentials.</td>
+                    <td>Secure authentication, initial password setup and password updates, profile display, and role-specific workflows.</td>
+                    <td>Passwords are encrypted using RSA-OAEP before transmission; session tokens (<code>accessToken</code> / <code>refreshToken</code>) are stored in OS-backed secure storage (iOS Keychain / Android EncryptedSharedPreferences). Never sold.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Precise Location (Foreground &amp; Background)</th>
+                    <td>GPS coordinates (latitude &amp; longitude), accuracy reading, timestamp, and simulated/mock location indicator.</td>
+                    <td>Verify hub-zone presence at shift start, keep dispatch aware of rider availability while on shift, dispatch nearby orders, and prevent spoofed GPS fixes.</td>
+                    <td>Streamed in real time to Kazyon servers via Socket.IO (buffered locally in encrypted/scoped outbox if offline until reconnected). Not collected outside active shifts.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Camera</th>
+                    <td>Camera access (<code>CAMERA</code> / <code>NSCameraUsageDescription</code>) for the built-in barcode scanner.</td>
+                    <td>Scan printed product barcodes during order picking to verify picked items against the customer order.</td>
+                    <td>Processed locally on-device in real time only. No photos or video recordings are saved or uploaded.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Order, Shift &amp; Billing Records</th>
+                    <td>Assigned orders, picking/hand-off/delivery timestamps, missing items and alternatives, shift schedules, break requests, billing cycles, and cash-to-collect totals.</td>
+                    <td>Fulfill orders accurately, maintain operational audit trails, and display rider earnings and settlement cycles.</td>
+                    <td>Stored on Kazyon's secured backend servers and displayed in-app for operational execution and settlement transparency.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Notifications, Diagnostics &amp; Updates</th>
+                    <td>Firebase Cloud Messaging (FCM) device token, Crashlytics crash logs, non-PII operational events, tracking config (Firestore), network connectivity state, and app version.</td>
+                    <td>Deliver real-time order, shift, and break alerts; diagnose crashes and improve stability; enforce required app versions; deliver runtime patches.</td>
+                    <td>Processed via Google Firebase and Shorebird. Sensitive PII (passwords, tokens, phone numbers, GPS coordinates) is excluded from crash diagnostics.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Device &amp; System Helpers</th>
+                    <td>Notification permission, Android foreground service (<code>location|dataSync</code>), optional Android battery-optimization exemption, and external dialer / maps launch.</td>
+                    <td>Display the persistent active-shift notification, prevent the OS from terminating live shift tracking, and launch the system dialer or Maps for customer delivery.</td>
+                    <td>Local device controls only. Calling a customer opens the system dialer without requesting call-log or contacts access.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            </div>
+
+            <h3>Handling of Kazyon Customer Information</h3>
+            <p>
+              To complete deliveries, the app displays relevant customer fulfillment details (such as customer name, delivery address, and phone number via the system dialer). Riders and pickers must use customer information exclusively to deliver the assigned order and must never copy, store, or contact customers for unrelated purposes.
+            </p>
+          </section>
+
+          <!-- 3. Prominent Background Location Disclosure -->
+          <section class="policy-section" id="en-location">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">03</span>
+              <h2>Prominent Location Disclosure (Foreground &amp; Background)</h2>
+            </div>
+
+            <div class="callout callout--warn">
+              <svg class="icon callout-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+              </svg>
+              <div class="callout-body">
+                <p class="callout-title">Important Notice Regarding Background Location Collection</p>
+                <p>
+                  <strong>Kazyon Biker</strong> collects precise location data even when the app is closed or running in the background <strong>strictly while you are on an active work shift</strong>, in order to verify that you remain within your assigned hub zone, dispatch nearby orders, and support live delivery fulfillment.
+                </p>
+              </div>
+            </div>
+
+            <ul>
+              <li><strong>When collection starts:</strong> A one-shot location check runs when you tap "Start Work" to confirm you are within the assigned hub zone. Continuous location updates begin only after your shift becomes active.</li>
+              <li><strong>Visible transparency:</strong> On <strong>Android</strong>, continuous tracking runs inside a visible foreground service (<code>location|dataSync</code>) with a persistent notification ("You can receive orders") that includes an instant <strong>End Shift</strong> action. On <strong>iOS</strong>, the system displays its blue background-location indicator / Dynamic Island pill throughout tracking.</li>
+              <li><strong>When collection stops:</strong> All foreground and background location collection stops automatically and immediately when you end your shift or log out.</li>
+              <li><strong>Temporary offline buffering:</strong> If your mobile connection drops during an active shift, recent location fixes are buffered locally in a temporary queue on the device and flushed once connectivity resumes.</li>
+              <li><strong>Simulated / mock GPS detection:</strong> The app inspects OS-provided mock-location flags during shifts to ensure fair order dispatch and operational integrity.</li>
+              <li><strong>Battery optimization exemption (Android):</strong> The app may optionally prompt you to exempt it from aggressive battery optimization so the OS does not silently terminate live shift tracking. You can revoke this anytime in Android system settings.</li>
+            </ul>
+          </section>
+
+          <!-- 4. Camera -->
+          <section class="policy-section" id="en-camera">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">04</span>
+              <h2>Camera &amp; Barcode Scanner Usage</h2>
+            </div>
+            <p>
+              The app requests camera permission solely when you open the <strong>Barcode Scanner</strong> during order picking (<code>IN_PICKING</code>) to verify printed product barcodes against assigned order lines.
+            </p>
+            <ul>
+              <li>Camera frames are decoded locally on your device in real time; the app does <strong>not</strong> capture, save, or upload photos or video recordings to Kazyon servers or to your device gallery.</li>
+              <li>Scanning is optional and the camera is never activated in the background or outside the scanner screen.</li>
+              <li>You may revoke camera access at any time through your device settings.</li>
+            </ul>
+          </section>
+
+          <!-- 5. How We Use Data -->
+          <section class="policy-section" id="en-usage">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">05</span>
+              <h2>How We Use Information</h2>
+            </div>
+            <p>We use the collected information exclusively for the following operational and security purposes:</p>
+            <ul>
+              <li>Authenticate your workforce account, maintain secure sessions, and enforce password security policies.</li>
+              <li>Verify hub-zone eligibility, start/end shifts, and coordinate supervisor-approved breaks.</li>
+              <li>Assign, pick, verify, and deliver customer orders, including map visualization and navigation hand-off.</li>
+              <li>Calculate and present shift histories, billing cycles, and net cash-to-collect summaries.</li>
+              <li>Deliver real-time push notifications and audio alerts for new orders, customer item edits, shift updates, and break approvals.</li>
+              <li>Diagnose crashes, verify compatible app versions, and deliver stability updates.</li>
+              <li>Comply with applicable labor, tax, accounting, and regulatory obligations in Egypt.</li>
+            </ul>
+            <p>
+              <strong>What we never do:</strong> We do not use your information for advertising, cross-app tracking, or marketing profiling, and we never sell or rent personal data to third parties.
+            </p>
+          </section>
+
+          <!-- 6. Third-Party Services -->
+          <section class="policy-section" id="en-third-parties">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">06</span>
+              <h2>Third-Party Service Providers</h2>
+            </div>
+            <p>
+              We rely on trusted infrastructure providers to power mapping, notifications, crash diagnostics, and runtime updates. Each provider processes only the technical data necessary for its service under its own privacy terms:
+            </p>
+            <ul class="provider-grid" role="list">
+              <li class="provider-card">
+                <p class="provider-name">Google Firebase</p>
+                <p>Push notifications (Cloud Messaging), crash reporting (Crashlytics), non-PII operational telemetry (Analytics), and remote tracking configuration (Cloud Firestore).</p>
+                <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy Policy</a>
+              </li>
+              <li class="provider-card">
+                <p class="provider-name">Google Maps Platform</p>
+                <p>Map rendering, hub-zone and delivery-zone overlays, and route/directions support on iOS and Android devices with Google Play Services.</p>
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+              </li>
+              <li class="provider-card">
+                <p class="provider-name">Mapbox Maps SDK</p>
+                <p>Fallback map renderer used exclusively on Android devices without Google Play Services to display hub and delivery zones.</p>
+                <a href="https://www.mapbox.com/legal/privacy" target="_blank" rel="noopener noreferrer">Mapbox Privacy Policy</a>
+              </li>
+              <li class="provider-card">
+                <p class="provider-name">Shorebird</p>
+                <p>Over-the-air Dart code updates (patches) to ship timely reliability and security fixes without collecting personal user data.</p>
+                <a href="https://shorebird.dev/privacy/" target="_blank" rel="noopener noreferrer">Shorebird Privacy Policy</a>
+              </li>
+            </ul>
+            <p>
+              We may also disclose information where required by applicable Egyptian law, court order, or valid request from a competent governmental authority.
+            </p>
+          </section>
+
+          <!-- 7. Security & Retention -->
+          <section class="policy-section" id="en-security">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">07</span>
+              <h2>Data Security &amp; Retention</h2>
+            </div>
+            <h3>Security Safeguards</h3>
+            <ul>
+              <li><strong>Encryption in transit:</strong> All network requests use HTTPS/TLS encryption, and user passwords receive additional RSA-OAEP encryption prior to transmission.</li>
+              <li><strong>Encrypted on-device storage:</strong> Access tokens, refresh tokens, and sensitive session data are stored exclusively via OS-backed secure storage (iOS Keychain and Android EncryptedSharedPreferences).</li>
+              <li><strong>PII redaction in logs:</strong> Production crash reports and diagnostic logs redact sensitive personal data (passwords, tokens, phone numbers, and precise coordinates).</li>
+              <li><strong>Full local wipe on logout:</strong> Signing out or session expiry clears all locally cached tokens, user profile data, and scoped offline caches from the device.</li>
+            </ul>
+
+            <h3>Data Retention</h3>
+            <p>
+              We retain account details, shift logs, order fulfillment records, and billing/settlement histories for the duration of your active engagement with Kazyon and thereafter only for the periods required by Egyptian labor, tax, commercial, and audit laws. Once retention periods expire, data is securely deleted or anonymized.
+            </p>
+          </section>
+
+          <!-- 8. Rights & Account / Data Deletion -->
+          <section class="policy-section" id="en-deletion">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">08</span>
+              <h2>Your Rights &amp; Account / Data Deletion</h2>
+            </div>
+            <p>
+              Under the <strong>Egyptian Personal Data Protection Law No. 151 of 2020</strong>, you have the following rights regarding your personal data:
+            </p>
+            <ul>
+              <li><strong>Right of access:</strong> Request confirmation of the personal data we hold about you and obtain a copy.</li>
+              <li><strong>Right to rectification:</strong> Request correction or updating of inaccurate or incomplete profile details.</li>
+              <li><strong>Right to manage permissions:</strong> Revoke location, camera, or notification permissions at any time via your device settings (note that location access is required to start and operate an active shift).</li>
+              <li><strong>Right to request deletion or deactivation:</strong> Request account deactivation and deletion of personal data not subject to mandatory statutory retention.</li>
+            </ul>
+
+            <div class="callout callout--info" id="en-deletion-guide">
+              <svg class="icon callout-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+              </svg>
+              <div class="callout-body">
+                <p class="callout-title">How to Request Account or Data Deletion</p>
+                <p>
+                  Because <strong>Kazyon Biker</strong> accounts are provisioned by Kazyon, you may submit a deletion request by emailing <a data-config-mailto href="mailto:privacy@kazyon.com"><span data-config="contactEmail">privacy@kazyon.com</span></a> with the subject <strong>"Kazyon Biker Account Deletion Request"</strong> including your username and registered phone number, or through your hub supervisor / Kazyon HR. After verifying your identity, we will process your request within <strong>30 days</strong> and inform you of any financial, payroll, or tax records we are legally required to retain.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 9. Children & Changes -->
+          <section class="policy-section" id="en-children">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">09</span>
+              <h2>Children's Privacy &amp; Policy Updates</h2>
+            </div>
+            <h3>Children's Privacy</h3>
+            <p>
+              Kazyon Biker is a workforce tool strictly for authorized adults (18 years and older). It is not intended for children, and we do not knowingly collect personal information from anyone under 18.
+            </p>
+            <h3>Changes to This Policy</h3>
+            <p>
+              We may update this Privacy Policy periodically to reflect updates in the app or applicable legal requirements. The revised policy will be posted on this page with an updated Effective Date, and material changes will be communicated via the app or official operational channels.
+            </p>
+          </section>
+
+          <!-- 10. FAQ Accordion -->
+          <section class="policy-section accordion" id="en-faq" aria-labelledby="en-faq-heading">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">10</span>
+              <h2 id="en-faq-heading">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="accordion-toolbar js-only">
+              <button
+                type="button"
+                class="accordion-toggle-all"
+                commandfor="en-faq"
+                command="--toggle-all"
+                aria-expanded="false"
+              >
+                <span class="label-expand">Expand all</span>
+                <span class="label-collapse">Collapse all</span>
+              </button>
+            </div>
+
+            <details class="faq-item">
+              <summary>Does Kazyon Biker track my location after my shift ends or on days off?</summary>
+              <div class="faq-answer">
+                <p>No. Location is checked once when starting work and tracked continuously only while your shift is active. The moment you end your shift or log out, background location tracking stops immediately.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Does the app save photos or videos when I scan a barcode?</summary>
+              <div class="faq-answer">
+                <p>No. The camera is used only for live on-device barcode decoding during order picking. No images or video frames are saved to your device or uploaded to any server.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Why does the app request "Always" location permission and show an ongoing notification?</summary>
+              <div class="faq-answer">
+                <p>During deliveries you may switch to a navigation app or lock your screen. Background location permission and Android's persistent foreground-service notification ensure uninterrupted order dispatch while keeping tracking transparent and giving you a one-tap option to end your shift.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>How do I clear local app data or request full account deletion?</summary>
+              <div class="faq-answer">
+                <p>Logging out immediately clears all session tokens and local user caches from your device. To request permanent account deactivation or personal data deletion, follow the instructions in the "Your Rights &amp; Account / Data Deletion" section above.</p>
+              </div>
+            </details>
+          </section>
+
+          <!-- 11. Contact -->
+          <section class="policy-section" id="en-contact">
+            <div class="section-header">
+              <span class="section-num" aria-hidden="true">11</span>
+              <h2>Contact Us</h2>
+            </div>
+            <p>
+              If you have questions about this Privacy Policy or wish to exercise any of your data protection rights, please contact us using the details below:
+            </p>
+
+            <div class="contact-card">
+              <dl class="contact-list">
+                <div>
+                  <dt>Data Controller</dt>
+                  <dd><span data-config="legalEntityEn">Kazyon Egypt</span></dd>
+                </div>
+                <div>
+                  <dt>Privacy Contact Email</dt>
+                  <dd><a data-config-mailto href="mailto:privacy@kazyon.com"><span data-config="contactEmail">privacy@kazyon.com</span></a></dd>
+                </div>
+                <div>
+                  <dt>Jurisdiction</dt>
+                  <dd><span data-config="addressEn">Arab Republic of Egypt</span></dd>
+                </div>
+                <div>
+                  <dt>Application &amp; Package ID</dt>
+                  <dd>Kazyon Biker (<code>com.kazyon.biker</code>)</dd>
+                </div>
+              </dl>
+
+              <div class="contact-actions">
+                <a class="btn btn--primary" data-config-mailto href="mailto:privacy@kazyon.com">
+                  <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                  Email Privacy Team
+                </a>
+                <button type="button" class="btn btn--secondary js-only" data-copy-email>
+                  <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span data-copy-label>Copy Email Address</span>
+                </button>
+              </div>
+            </div>
+          </section>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>
+        <span data-lang-inline="ar">&copy; <span data-config="copyrightYear">2026</span> <span data-config="legalEntityAr">كازيون مصر (Kazyon Egypt)</span>. جميع الحقوق محفوظة.</span>
+        <span data-lang-inline="en" hidden>&copy; <span data-config="copyrightYear">2026</span> <span data-config="legalEntityEn">Kazyon Egypt</span>. All rights reserved.</span>
+      </p>
+      <p>
+        <span data-lang-inline="ar">تطبيق كازيون بايكر — <code>com.kazyon.biker</code></span>
+        <span data-lang-inline="en" hidden>Kazyon Biker — <code>com.kazyon.biker</code></span>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    /* =========================================================================
+       EDIT BEFORE PUBLISHING TO GITHUB PAGES
+       Update the placeholder values below once — every reference on both the
+       Arabic and English views updates automatically.
+       ========================================================================= */
+    const POLICY_CONFIG = {
+      contactEmail: 'privacy@kazyon.com',       // TODO: replace with official privacy/support email
+      legalEntityAr: 'كازيون مصر (Kazyon Egypt)', // TODO: replace with full registered Arabic legal entity name
+      legalEntityEn: 'Kazyon Egypt',            // TODO: replace with full registered English legal entity name
+      addressAr: 'جمهورية مصر العربية',          // TODO: optional registered HQ address in Arabic
+      addressEn: 'Arab Republic of Egypt',      // TODO: optional registered HQ address in English
+      effectiveDateAr: '1 ديسمبر 2026',
+      effectiveDateEn: 'December 1, 2026',
+      copyrightYear: '2026',
+    };
+
+    const META_BY_LANG = {
+      ar: {
+        dir: 'rtl',
+        title: 'سياسة الخصوصية | كازيون بايكر',
+        description:
+          'سياسة الخصوصية لتطبيق كازيون بايكر (Kazyon Biker) لنظامَي Android و iOS — توضيح جمع البيانات، تتبع الموقع أثناء الوردية، الكاميرا، الإشعارات، وحقوق المستخدمين.',
+        switchedAnnouncement: 'تم التبديل إلى اللغة العربية',
+        copiedLabel: 'تم نسخ البريد الإلكتروني',
+        copyLabel: 'نسخ البريد الإلكتروني',
+      },
+      en: {
+        dir: 'ltr',
+        title: 'Privacy Policy | Kazyon Biker',
+        description:
+          'Privacy Policy for the Kazyon Biker Android & iOS mobile app covering account data, active-shift location tracking, barcode camera usage, notifications, and data deletion rights.',
+        switchedAnnouncement: 'Switched to English',
+        copiedLabel: 'Email copied to clipboard',
+        copyLabel: 'Copy Email Address',
+      },
+    };
+
+    const STORAGE_KEY = 'kazyon_biker_privacy_lang';
+    const rootEl = document.documentElement;
+    const announcer = document.getElementById('live-announcer');
+    const descriptionMeta = document.querySelector('meta[name="description"]');
+
+    // Friendly language-agnostic hash slugs (e.g. #location -> #ar-location / #en-location)
+    const SECTION_SLUGS = [
+      'overview',
+      'data-collected',
+      'location',
+      'camera',
+      'usage',
+      'third-parties',
+      'security',
+      'deletion',
+      'children',
+      'faq',
+      'contact',
+    ];
+
+    let activeLang = 'ar';
+    let tocObserver = null;
+
+    function announce(message) {
+      if (!announcer) return;
+      announcer.textContent = '';
+      window.setTimeout(() => {
+        announcer.textContent = message;
+      }, 40);
+    }
+
+    function applyConfig() {
+      for (const el of document.querySelectorAll('[data-config]')) {
+        const key = el.getAttribute('data-config');
+        if (key && Object.hasOwn(POLICY_CONFIG, key)) {
+          el.textContent = POLICY_CONFIG[key];
+        }
+      }
+      for (const link of document.querySelectorAll('[data-config-mailto]')) {
+        link.setAttribute('href', `mailto:${POLICY_CONFIG.contactEmail}`);
+      }
+    }
+
+    function bindTocObserver(lang) {
+      if (tocObserver) {
+        tocObserver.disconnect();
+        tocObserver = null;
+      }
+
+      const pane = document.getElementById(`pane-${lang}`);
+      if (!pane || !('IntersectionObserver' in window)) return;
+
+      const sections = Array.from(pane.querySelectorAll('.policy-section[id]'));
+      const linksById = new Map();
+      for (const link of pane.querySelectorAll('.toc-list a[href^="#"]')) {
+        linksById.set(link.getAttribute('href').slice(1), link);
+      }
+
+      const setCurrent = (id) => {
+        for (const [linkId, linkEl] of linksById.entries()) {
+          if (linkId === id) {
+            linkEl.setAttribute('aria-current', 'location');
+          } else {
+            linkEl.removeAttribute('aria-current');
+          }
+        }
+      };
+
+      if (sections.length > 0) setCurrent(sections[0].id);
+
+      tocObserver = new IntersectionObserver(
+        (entries) => {
+          const visible = entries
+            .filter((entry) => entry.isIntersecting)
+            .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+          if (visible.length > 0) {
+            setCurrent(visible[0].target.id);
+          }
+        },
+        { rootMargin: '-18% 0px -68% 0px', threshold: 0 }
+      );
+
+      for (const section of sections) {
+        tocObserver.observe(section);
+      }
+    }
+
+    function setLanguage(lang, { persist = true, announceChange = false, updateUrl = false } = {}) {
+      const normalized = lang === 'en' ? 'en' : 'ar';
+      activeLang = normalized;
+      const meta = META_BY_LANG[normalized];
+
+      rootEl.setAttribute('lang', normalized);
+      rootEl.setAttribute('dir', meta.dir);
+      document.title = meta.title;
+      if (descriptionMeta) descriptionMeta.setAttribute('content', meta.description);
+
+      for (const pane of document.querySelectorAll('[data-lang-pane]')) {
+        pane.hidden = pane.getAttribute('data-lang-pane') !== normalized;
+      }
+      for (const inlineEl of document.querySelectorAll('[data-lang-inline]')) {
+        inlineEl.hidden = inlineEl.getAttribute('data-lang-inline') !== normalized;
+      }
+      for (const btn of document.querySelectorAll('[data-set-lang]')) {
+        const isSelected = btn.getAttribute('data-set-lang') === normalized;
+        btn.setAttribute('aria-pressed', String(isSelected));
+      }
+
+      if (persist) {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, normalized);
+        } catch {
+          // Ignore storage restrictions in private contexts
+        }
+      }
+
+      if (updateUrl && window.history?.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set('lang', normalized);
+        window.history.replaceState(null, '', url.toString());
+      }
+
+      bindTocObserver(normalized);
+
+      if (announceChange) {
+        announce(meta.switchedAnnouncement);
+      }
+    }
+
+    function resolveInitialLanguage() {
+      const params = new URLSearchParams(window.location.search);
+      const queryLang = params.get('lang')?.toLowerCase();
+      if (queryLang === 'en' || queryLang === 'ar') return queryLang;
+
+      const hash = window.location.hash.replace(/^#/, '');
+      if (hash.startsWith('en-')) return 'en';
+      if (hash.startsWith('ar-')) return 'ar';
+
+      try {
+        const saved = window.localStorage.getItem(STORAGE_KEY);
+        if (saved === 'en' || saved === 'ar') return saved;
+      } catch {
+        // Ignore storage errors
+      }
+      return 'ar';
+    }
+
+    function scrollToFriendlyHash() {
+      const rawHash = window.location.hash.replace(/^#/, '');
+      if (!rawHash) return;
+      if (SECTION_SLUGS.includes(rawHash)) {
+        const target = document.getElementById(`${activeLang}-${rawHash}`);
+        if (target) target.scrollIntoView();
+      }
+    }
+
+    // Language switch buttons
+    for (const btn of document.querySelectorAll('[data-set-lang]')) {
+      btn.addEventListener('click', () => {
+        const nextLang = btn.getAttribute('data-set-lang');
+        if (nextLang !== activeLang) {
+          setLanguage(nextLang, { persist: true, announceChange: true, updateUrl: true });
+        }
+      });
+    }
+
+    // Print button
+    const printBtn = document.getElementById('btn-print');
+    if (printBtn) {
+      printBtn.addEventListener('click', () => window.print());
+    }
+
+    // Copy email buttons
+    for (const copyBtn of document.querySelectorAll('[data-copy-email]')) {
+      copyBtn.addEventListener('click', async () => {
+        const labelEl = copyBtn.querySelector('[data-copy-label]');
+        const meta = META_BY_LANG[activeLang];
+        try {
+          await navigator.clipboard.writeText(POLICY_CONFIG.contactEmail);
+          if (labelEl) labelEl.textContent = meta.copiedLabel;
+          announce(meta.copiedLabel);
+          window.setTimeout(() => {
+            if (labelEl) labelEl.textContent = meta.copyLabel;
+          }, 2200);
+        } catch {
+          window.location.href = `mailto:${POLICY_CONFIG.contactEmail}`;
+        }
+      });
+    }
+
+    // Accordion Expand All / Collapse All (Invoker Commands + click fallback)
+    function toggleAccordionAll(accordion, sourceBtn) {
+      const shouldExpand = sourceBtn.getAttribute('aria-expanded') !== 'true';
+      for (const details of accordion.querySelectorAll(':scope > details')) {
+        details.open = shouldExpand;
+      }
+      sourceBtn.setAttribute('aria-expanded', String(shouldExpand));
+    }
+
+    if (Object.hasOwn(HTMLButtonElement.prototype, 'commandForElement')) {
+      document.addEventListener(
+        'command',
+        (event) => {
+          if (event.command !== '--toggle-all') return;
+          toggleAccordionAll(event.target, event.source);
+        },
+        { capture: true }
+      );
+    } else {
+      for (const btn of document.querySelectorAll('[command="--toggle-all"]')) {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('commandfor');
+          const accordion = targetId ? document.getElementById(targetId) : null;
+          if (accordion) toggleAccordionAll(accordion, btn);
+        });
+      }
+    }
+
+    // Sync Expand All / Collapse All button state when individual items toggle
+    document.addEventListener(
+      'toggle',
+      (event) => {
+        if (!event.target.matches('.accordion > details')) return;
+        const accordion = event.target.parentElement;
+        const toggleBtn = accordion.querySelector('[command="--toggle-all"]');
+        if (!toggleBtn) return;
+        const items = accordion.querySelectorAll(':scope > details');
+        const allOpen = Array.prototype.every.call(items, (d) => d.open);
+        toggleBtn.setAttribute('aria-expanded', String(allOpen));
+      },
+      { capture: true }
+    );
+
+    // Initialize
+    applyConfig();
+    setLanguage(resolveInitialLanguage(), { persist: false, announceChange: false, updateUrl: false });
+    scrollToFriendlyHash();
+    window.addEventListener('hashchange', scrollToFriendlyHash);
+  </script>
+</body>
+</html>
